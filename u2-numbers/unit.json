@@ -1,0 +1,485 @@
+{
+ "slug": "u2-numbers",
+ "title_ko": "Numbers, Time & Money",
+ "title_en": "លេខ ម៉ោង និងលុយ",
+ "subtitle": "Week 2 · counting, clock and market English",
+ "description": "ឯកតាទី ២ សម្រាប់អ្នកនិយាយភាសាខ្មែរ៖ លេខ ១–១០៰ ម៉ោង ដុល្លារ និងរៀល។ 8 picture cards + native audio, the traps Khmer speakers fall into (thirteen/thirty, *how many money), at/on/in practice and 24 words.",
+ "sections": [
+  {
+   "id": "nums",
+   "ko": "Numbers",
+   "en": "លេខ",
+   "color": "#0052A4"
+  },
+  {
+   "id": "teens",
+   "ko": "Teens & Tens",
+   "en": "ដប់ និង សិប",
+   "color": "#EF7F1E"
+  },
+  {
+   "id": "time",
+   "ko": "Clock",
+   "en": "ម៉ោង",
+   "color": "#00A835"
+  },
+  {
+   "id": "money",
+   "ko": "Money",
+   "en": "លុយ",
+   "color": "#996CAC"
+  }
+ ],
+ "spine": {
+  "title": "The route · one morning at the market",
+  "note": "ដំណើរព្រឹកមួយ៖ រាប់លេខ → ផ្ដល់លេខទូរសព្ទ → បែងចែក 13/30 → សួរម៉ោង → ណាត់ជួបថ្ងៃចន្ទ → តម្លៃដុល្លារ → បង់រៀល ឬ QR → ទិញផ្លែឈើ និងទទួលលុយអាប់។"
+ },
+ "explain": {
+  "title": "The big picture · រូបភាពធំ",
+  "why": "អ្វីដែលពិបាកជាងគេ មិនមែនលេខថ្មីទេ តែជាសំឡេងចុងពាក្យ (six កុំឱ្យក្លាយជា sick) និងភាពខុសគ្នារវាង -teen នឹង -ty ព្រោះភាសាខ្មែរមិនលើកសំឡេងខ្ពស់នៅក្នុងពាក្យទេ។ ចាំបួនយ៉ាង៖ បញ្ចេញសូរស័ព្ទចុងឱ្យចប់ · -teen វែងមាន ន ចុង · មួយម៉ឺន = ten thousand · និយាយម៉ោងតាមលេខ digital។",
+  "tiles": [
+   {
+    "img": "img/x-teen.svg",
+    "ko": "teen ≠ ty",
+    "en": "-teen វែង + សូរស័ព្ទ n ចុង · -ty ខ្លី គ្មាន n",
+    "color": "#EF7F1E"
+   },
+   {
+    "img": "img/x-coda.svg",
+    "ko": "Keep the end",
+    "en": "six ≠ sick · dollars kilos minutes ត្រូវមាន -s",
+    "color": "#0052A4"
+   },
+   {
+    "img": "img/x-moen.svg",
+    "ko": "10,000 = ten thousand",
+    "en": "មួយម៉ឺន គឺ ten thousand មិនមែន one thousand ទេ",
+    "color": "#00A835"
+   },
+   {
+    "img": "img/x-clock.svg",
+    "ko": "It's + hour + minute",
+    "en": "It's three-thirty · U2 ប្រើតាម digital មុន",
+    "color": "#996CAC"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "sec": "nums",
+   "img": "img/c1-count.svg",
+   "flat": true,
+   "alt": "Number blocks one to ten with the last block glowing",
+   "hook": "Counting",
+   "ko": "One, two, three … six, seven … ten!",
+   "en": "មួយ ពីរ បី … ប្រាំមួយ ប្រាំពីរ … ដប់!",
+   "audio": "audio/c1.mp3"
+  },
+  {
+   "sec": "nums",
+   "img": "img/c2-phone.svg",
+   "flat": true,
+   "alt": "A phone screen showing a number in three chunks",
+   "hook": "Phone number",
+   "ko": "My phone number is zero-one-two, three-four-five, six-seven-eight.",
+   "en": "លេខទូរសព្ទខ្ញុំ គឺ ០១២ ៣៤៥ ៦៧៨។",
+   "audio": "audio/c2.mp3"
+  },
+  {
+   "sec": "teens",
+   "img": "img/c3-tags.svg",
+   "flat": true,
+   "alt": "Two price tags, 13 and 30, with a line between them",
+   "hook": "13 or 30?",
+   "ko": "Thirteen dollars — not thirty.",
+   "en": "ដប់បីដុល្លារ — មិនមែនសាមសិបទេ។",
+   "audio": "audio/c3.mp3"
+  },
+  {
+   "sec": "time",
+   "img": "img/c4-clock.svg",
+   "flat": true,
+   "alt": "A clock showing half past three",
+   "hook": "What time?",
+   "ko": "It's three-thirty.",
+   "en": "ម៉ោងបីកន្លះ។",
+   "audio": "audio/c4.mp3"
+  },
+  {
+   "sec": "time",
+   "img": "img/c5-cal.svg",
+   "flat": true,
+   "alt": "A calendar page marked Monday with a clock at eight",
+   "hook": "Monday",
+   "ko": "See you at eight o'clock on Monday morning.",
+   "en": "ជួបគ្នាម៉ោង ៨ គត់ ព្រឹកថ្ងៃចន្ទ។",
+   "audio": "audio/c5.mp3"
+  },
+  {
+   "sec": "money",
+   "img": "img/c6-usd.svg",
+   "flat": true,
+   "alt": "A two dollar bill and a half coin on a cafe table",
+   "hook": "Price",
+   "ko": "It's two dollars fifty.",
+   "en": "ពីរដុល្លារហាសិប។",
+   "audio": "audio/c6.mp3"
+  },
+  {
+   "sec": "money",
+   "img": "img/c7-qr.svg",
+   "flat": true,
+   "alt": "A QR payment code next to a stack of riel notes",
+   "hook": "Riel & QR",
+   "ko": "Ten thousand riel, please — you can pay by QR or cash.",
+   "en": "ដប់ពាន់រៀល — អ្នកអាចបង់តាម QR ឬសាច់ប្រាក់។",
+   "audio": "audio/c7.mp3"
+  },
+  {
+   "sec": "money",
+   "img": "img/c8-scale.svg",
+   "flat": true,
+   "alt": "A market scale with two kilos of mangoes and coins beside it",
+   "hook": "At the market",
+   "ko": "Two kilos, please. Here is your change.",
+   "en": "ពីរគីឡូ — នេះលុយអាប់របស់អ្នក។",
+   "audio": "audio/c8.mp3"
+  }
+ ],
+ "qa": [
+  {
+   "title": "Traps · Khmer habits",
+   "small": "អានមុនគេ",
+   "kind": "trap",
+   "note": "ប្រយោគ ៥ ដែលជនជាតិខ្មែរច្រើននិយាយខុស និងវិធីនិយាយដែលត្រូវ។",
+   "items": [
+    {
+     "q": "Is 'sick' the same as 'six'?",
+     "qen": "តើ «sick» ដូចគ្នានឹង «six» ទេ?",
+     "qaudio": "audio/qt1.mp3",
+     "a": "No. Six ends with two sounds: k then s.",
+     "aen": "មិនត្រូវទេ។ six បញ្ចប់ដោយសូរស័ព្ទពីរ៖ k នាំ ដោយ s។",
+     "why": "ភាសាខ្មែរមិនបញ្ចេញ /s/ នៅចុងពាក្យទេ (ស នៅចុង = [h]) ដូច្នេះ six ងាយក្លាយជា sick។ ត្រូវបញ្ចេញ k និង s ឱ្យចប់។",
+     "audio": "audio/at1.mp3"
+    },
+    {
+     "q": "Thirteen or thirty — are they the same word?",
+     "qen": "thirteen នឹង thirty ពាក្យដូចគ្នាទេ?",
+     "qaudio": "audio/qt2.mp3",
+     "a": "No. Thirteen ends with a long TEE and an N. Thirty is short, no N.",
+     "aen": "ខុស។ thirteen បញ្ចប់ដោយ TEE វែង និង n។ thirty ខ្លី គ្មាន n។",
+     "why": "ភាសាខ្មែរមិនលើកសំឡេងខ្ពស់នៅក្នុងពាក្យទេ ដូច្នេះការលើកសំឡេងតែមួយមុខ មិនគ្រប់គ្រាន់ទេ។ ចាំថា -teen មាន [n] នៅចុង។",
+     "audio": "audio/at2.mp3"
+    },
+    {
+     "q": "How many money? — correct?",
+     "qen": "«How many money?» ត្រូវទេ?",
+     "qaudio": "audio/qt3.mp3",
+     "a": "No. Say: How much money? Money has no plural.",
+     "aen": "មិនត្រូវទេ។ និយាយថា៖ How much money? Money គ្មានពហុវចនៈទេ។",
+     "why": "ភាសាខ្មែរប្រើ ប៉ុន្មាន មួយគត់ សម្រាប់ទាំងអស់ដែលរាប់បាន និងរាប់មិនបាន។ អង់គ្លេសបំបែក how much (រាប់មិនបាន) នឹង how many (រាប់បាន)។",
+     "audio": "audio/at3.mp3"
+    },
+    {
+     "q": "I start work 8 o'clock — correct?",
+     "qen": "«I start work 8 o'clock» ត្រូវទេ?",
+     "qaudio": "audio/qt4.mp3",
+     "a": "Almost: I start work at eight o'clock. Clock → at · day → on · part of day → in.",
+     "aen": "ជិតត្រូវហើយ៖ I start work at eight o'clock។ ម៉ោង → at · ថ្ងៃ → on · កំឡុងពេលថ្ងៃ → in។",
+     "why": "ភាសាខ្មែរដាក់ពេលវេលានាំមុខ ឬតាមក្រោយ ដោយគ្មានបុព្វបទ។ អង់គ្លេសបំបែក at/on/in តាមប្រភេទពេលវេលា។",
+     "audio": "audio/at4.mp3"
+    },
+    {
+     "q": "This how much? — correct?",
+     "qen": "«This how much?» ត្រូវទេ?",
+     "qaudio": "audio/qt5.mp3",
+     "a": "No. Say: How much is this? The question word comes first.",
+     "aen": "មិនត្រូវទេ។ និយាយថា៖ How much is this? ពាក្យសួរត្រូវនៅនាំមុខ។",
+     "why": "ភាសាខ្មែរដាក់ ប៉ុន្មាន នៅចុងប្រយោគ និងលែង is។ អង់គ្លេសដាក់ How much នាំមុខ ហើយនៅត្រូវការ is។",
+     "audio": "audio/at5.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Practice · លំហាត់",
+   "small": "ជ្រើសរើសចម្លើយ",
+   "kind": "gram",
+   "note": "ស្ដាប់ រួចជ្រើសរើសចម្លើយត្រូវក្នុងចិត្ត។",
+   "items": [
+    {
+     "q": "ដប់បីដុល្លារ — thirteen dollars or thirty dollars?",
+     "qen": "ជ្រើសរើស៖ ដប់បីដុល្លារ ជាភាសាអង់គ្លេសអ្វី?",
+     "qaudio": "audio/qg1.mp3",
+     "a": "Thirteen dollars.",
+     "aen": "Thirteen dollars (មាន n នៅចុង -teen)។",
+     "why": "-teen វែងជាង និងមាន n ចុង · -ty ស្រាប់និងខ្លី។",
+     "audio": "audio/ag1.mp3"
+    },
+    {
+     "q": "The meeting is in Monday or on Monday?",
+     "qen": "ជ្រើសរើស៖ in Monday ឬ on Monday?",
+     "qaudio": "audio/qg2.mp3",
+     "a": "On Monday.",
+     "aen": "On Monday (ថ្ងៃ → on)។",
+     "why": "ថ្ងៃនៃសប្ដាហ៍ត្រូវការ on · ម៉ោងពិតប្រាកដត្រូវការ at។",
+     "audio": "audio/ag2.mp3"
+    },
+    {
+     "q": "How much kilos or How many kilos?",
+     "qen": "ជ្រើសរើស៖ How much kilos ឬ How many kilos?",
+     "qaudio": "audio/qg3.mp3",
+     "a": "How many kilos.",
+     "aen": "How many kilos (គីឡូរាប់បាន)។",
+     "why": "របស់រាប់បាន + plural → how many · របស់រាប់មិនបាន (money, water) → how much។",
+     "audio": "audio/ag3.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Real questions · សំណួរពិត",
+   "small": "គេនឹងសួរអ្នកបែបនេះ",
+   "kind": "qa",
+   "note": "សំណួរពិតនៅផ្សារ នៅការិយាល័យ និងពេលជួបគ្នា។ មានទាំងលំហាត់ត្រឡប់វិញពី U1។",
+   "items": [
+    {
+     "q": "How much is this?",
+     "qen": "អ្វីនេះតម្លៃប៉ុន្មាន?",
+     "qaudio": "audio/aq1.mp3",
+     "a": "It's three dollars fifty.",
+     "aen": "វាបីដុល្លារហាសិប។",
+     "why": "តម្លៃតែងត្រូវការ It's នាំមុខ (ភាសាខ្មែរអាចលែង)។",
+     "audio": "audio/ac1.mp3"
+    },
+    {
+     "q": "What time do you start work?",
+     "qen": "អ្នកធ្វើការម៉ោងប៉ុន្មាន?",
+     "qaudio": "audio/aq2.mp3",
+     "a": "At seven-thirty in the morning.",
+     "aen": "ម៉ោង ៧ និង ៣០ នាទីព្រឹក។",
+     "why": "at + ម៉ោង · in the morning = ព្រឹក។",
+     "audio": "audio/ac2.mp3"
+    },
+    {
+     "q": "Cash or QR?",
+     "qen": "បង់សាច់ប្រាក់ ឬ QR?",
+     "qaudio": "audio/aq3.mp3",
+     "a": "QR, please.",
+     "aen": "QR បាន។",
+     "why": "នៅភ្នំពេញ ២០២៦ KHQR ស្ទើរគ្រប់កន្លែង។",
+     "audio": "audio/ac3.mp3"
+    },
+    {
+     "q": "What is your name, and how do you spell it? What is your phone number?",
+     "qen": "តើអ្នកឈ្មោះអ្វី បរិយាយរបៀបណា? និងលេខទូរសព្ទប៉ុន្មាន?",
+     "qaudio": "audio/aq4.mp3",
+     "a": "My name is Ratha — R-A-T-H-A. My phone number is 012 345 678.",
+     "aen": "ខ្ញុំឈ្មោះ រដ្ឋា។ លេខទូរសព្ទ ០១២ ៣៤៥ ៦៧៨។",
+     "why": "ត្រឡប់វិញពី U1 (ឈ្មោះ) និង L0 (បរិយាយអក្សរ + ទូរសព្ទ)។",
+     "audio": "audio/ac4.mp3"
+    },
+    {
+     "q": "What do you do, and what time do you start?",
+     "qen": "អ្នកធ្វើការអ្វី និងចាប់ផ្ដើមម៉ោងប៉ុន្មាន?",
+     "qaudio": "audio/aq5.mp3",
+     "a": "I work at a cafe in BKK1. I start at seven-thirty.",
+     "aen": "ខ្ញុំធ្វើការនៅកាហ្វេមួយនៅ BKK1។ ខ្ញុំចាប់ផ្ដើមម៉ោង ៧ និង ៣០ នាទី។",
+     "why": "ត្រឡប់វិញពី U1 «What do you do?» + I work (មិនមែន *I am work)។",
+     "audio": "audio/ac5.mp3"
+    }
+   ]
+  },
+  {
+   "title": "When stuck · ពេលទប់មិនបាន",
+   "small": "ប្រយោគសង្គ្រោះ",
+   "kind": "surv",
+   "note": "និយាយប្រយោគទាំងនេះនៅពេលអ្នកមិនទាន់យល់។",
+   "items": [
+    {
+     "ko": "Sorry — can you say that again, one number at a time?",
+     "en": "សុំទោស — និយាយលេខម្ដងមួយៗបានទេ?",
+     "audio": "audio/s1.mp3"
+    },
+    {
+     "ko": "Is that thirteen or thirty?",
+     "en": "នោះដប់បី ឬសាមសិប?",
+     "audio": "audio/s2.mp3"
+    },
+    {
+     "ko": "One moment — I'm counting the change.",
+     "en": "សុំពេលបន្ដិច — ខ្ញុំកំពុងរាប់លុយអាប់។",
+     "audio": "audio/s3.mp3"
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "title": "Numbers & Phone · លេខ",
+   "color": "#0052A4",
+   "items": [
+    {
+     "ko": "number",
+     "en": "n. លេខ · my phone number",
+     "audio": "audio/v01.mp3"
+    },
+    {
+     "ko": "zero",
+     "en": "num. សូន្យ (លេខទូរសព្ទអាន «oh» ក៏បាន) · zero-one-two",
+     "audio": "audio/v02.mp3"
+    },
+    {
+     "ko": "thirteen",
+     "en": "num. ដប់បី · thirteen dollars",
+     "audio": "audio/v03.mp3"
+    },
+    {
+     "ko": "thirty",
+     "en": "num. សាមសិប · thirty minutes",
+     "audio": "audio/v04.mp3"
+    },
+    {
+     "ko": "hundred",
+     "en": "n. រយ (កុំដាក់ -s ក្រោយលេខ) · five hundred riel",
+     "audio": "audio/v05.mp3"
+    },
+    {
+     "ko": "thousand",
+     "en": "num. ពាន់ (មួយម៉ឺន = ten thousand) · ten thousand riel",
+     "audio": "audio/v06.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Clock & Time · ម៉ោង",
+   "color": "#00A835",
+   "items": [
+    {
+     "ko": "time",
+     "en": "n. ម៉ោង / ពេលវេលា · What time is it?",
+     "audio": "audio/v07.mp3"
+    },
+    {
+     "ko": "o'clock",
+     "en": "adv. គត់ (ប្រើបានតែម៉ោងពេញ) · at eight o'clock",
+     "audio": "audio/v08.mp3"
+    },
+    {
+     "ko": "minute",
+     "en": "n. នាទី (plural -s) · ten minutes",
+     "audio": "audio/v09.mp3"
+    },
+    {
+     "ko": "morning",
+     "en": "n. ពេលព្រឹក · at eight in the morning",
+     "audio": "audio/v10.mp3"
+    },
+    {
+     "ko": "today",
+     "en": "adv./n. ថ្ងៃនេះ (កុំដាក់ on/at នាំមុខ) · open today",
+     "audio": "audio/v11.mp3"
+    },
+    {
+     "ko": "Monday",
+     "en": "n. ថ្ងៃចន្ទ · on Monday morning",
+     "audio": "audio/v12.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Money verbs · សកម្មភាព",
+   "color": "#EF7F1E",
+   "items": [
+    {
+     "ko": "how much",
+     "en": "ថ្លៃប៉ុន្មាន (លុយ និងអ្វីរាប់មិនបាន) · How much is this?",
+     "audio": "audio/v13.mp3"
+    },
+    {
+     "ko": "how many",
+     "en": "ប៉ុន្មាន (របស់រាប់បាន) · How many kilos?",
+     "audio": "audio/v14.mp3"
+    },
+    {
+     "ko": "buy",
+     "en": "v. ទិញ · buy fruit at the market",
+     "audio": "audio/v15.mp3"
+    },
+    {
+     "ko": "pay",
+     "en": "v. បង់ប្រាក់ · pay by QR / pay in cash",
+     "audio": "audio/v16.mp3"
+    },
+    {
+     "ko": "cost",
+     "en": "v. មានតម្លៃ / ថ្លៃ · How much does it cost?",
+     "audio": "audio/v17.mp3"
+    },
+    {
+     "ko": "expensive",
+     "en": "adj. ថ្លៃ · too expensive (ចាំ៖ ថ្លៃ = price និង expensive)",
+     "audio": "audio/v18.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Currency & Market · រូបិយប័ណ្ណ",
+   "color": "#996CAC",
+   "items": [
+    {
+     "ko": "money",
+     "en": "n. លុយ / ប្រាក់ (រាប់មិនបាន គ្មាន -s) · much money",
+     "audio": "audio/v19.mp3"
+    },
+    {
+     "ko": "dollar",
+     "en": "n. ដុល្លារ (dollars plural) · two dollars fifty ($2.50)",
+     "audio": "audio/v20.mp3"
+    },
+    {
+     "ko": "riel",
+     "en": "n. រៀល · four thousand riel",
+     "audio": "audio/v21.mp3"
+    },
+    {
+     "ko": "cash",
+     "en": "n. សាច់ប្រាក់ (រាប់មិនបាន) · pay in cash",
+     "audio": "audio/v22.mp3"
+    },
+    {
+     "ko": "change",
+     "en": "n. លុយអាប់ · Here is your change",
+     "audio": "audio/v23.mp3"
+    },
+    {
+     "ko": "kilo",
+     "en": "n. គីឡូ (kilos plural) · two kilos, please",
+     "audio": "audio/v24.mp3"
+    }
+   ]
+  }
+ ],
+ "full_title": "One morning at the market · ព្រឹកមួយនៅផ្សារ",
+ "published": "2026-12-20",
+ "full": [
+  {
+   "title": "Numbers · លេខ",
+   "ko": "One, two, three … six, seven … ten! My phone number is zero-one-two, three-four-five, six-seven-eight.",
+   "en": "មួយ ពីរ បី … ប្រាំមួយ ប្រាំពីរ … ដប់! លេខទូរសព្ទខ្ញុំ គឺ ០១២ ៣៤៥ ៦៧៨។"
+  },
+  {
+   "title": "Teens & Tens · ដប់ និង សិប",
+   "ko": "Thirteen dollars — not thirty.",
+   "en": "ដប់បីដុល្លារ — មិនមែនសាមសិបទេ។"
+  },
+  {
+   "title": "Clock · ម៉ោង",
+   "ko": "It's three-thirty. See you at eight o'clock on Monday morning.",
+   "en": "ម៉ោងបីកន្លះ។ ជួបគ្នាម៉ោង ៨ គត់ ព្រឹកថ្ងៃចន្ទ។"
+  },
+  {
+   "title": "Money · លុយ",
+   "ko": "It's two dollars fifty. Ten thousand riel, please — you can pay by QR or cash. Two kilos, please. Here is your change.",
+   "en": "ពីរដុល្លារហាសិប។ ដប់ពាន់រៀល — អ្នកអាចបង់តាម QR ឬសាច់ប្រាក់។ ពីរគីឡូ — នេះលុយអាប់របស់អ្នក។"
+  }
+ ]
+}
