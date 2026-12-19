@@ -4,9 +4,12 @@
 4-week EFL curriculum prompt. Study language `en`, support language `ខ្មែរ` — see `site.json`.
 Voice: `en-US-AndrewNeural` (edge-tts).
 
-**Status (2026-12-19):** Unit 1 built and verified locally. **Owner review pending — do NOT push
-to GitHub until approved.** Planned repo when approved: `ysovanna/english-for-khmer`, public,
-Pages from `main` root (see studybook skill reference 01).
+**Status (2026-12-19):** Unit 1 built; two content-review rounds + one frontier deep-check round
+(antigravity-r1) applied on branch `improvements/antigravity-r1` — Khmer lexical/register fixes,
+3 new L1-interference traps (final-consonant deletion, a/an + BE+V guardrail, end-WH/do-support),
+renderer leaks fixed (Korean Hangul headings, `[check]` badges, TTS apostrophe stripping).
+**Owner review pending — do NOT push to GitHub until approved.** Planned repo when approved:
+`ysovanna/english-for-khmer`, public, Pages from `main` root (see studybook skill reference 01).
 
 ## Built
 - `l0-foundations/` — Letters & Sounds BEFORE speaking: 11 cards (letters vs sounds, silent e,
@@ -19,10 +22,11 @@ Pages from `main` root (see studybook skill reference 01).
   51 audio clips. Audited: no overflow @390px/desktop, all imgs load, audio 200s, tabs+hash work,
   focus mode + hide toggles work, Noto Sans Khmer renders.
 
-## Not yet built (curriculum themes)
-Week 2 Numbers/Time/Money · Daily Routines · Week 3 Shopping & Food · Directions & Transport ·
-Week 4 Work Basics. One unit per theme; traps block = Khmer L1 interference for that theme.
-Source-lesson coverage map: `docs/curriculum-map.md` (from the 90-lesson beginner workbook PDF).
+## Not yet built (curriculum themes — order per improved 4-week plan in docs/curriculum-map.md)
+Week 2 U2 Numbers/Time/Money · Week 3 U3 Cafe, Market & Food · Week 4 U4 Daily Routines, Family &
+Work. One unit per theme; traps block = Khmer L1 interference for that theme (gap matrix + which
+traps go where: docs/agy-report-raw.md §3). Every new unit's Real-questions block must include ≥2
+spiral-review items from the previous unit. Source-lesson coverage map: `docs/curriculum-map.md`.
 
 ## Local preview
 ```

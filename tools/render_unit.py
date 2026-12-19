@@ -200,7 +200,7 @@ def render(u):
     fh = [guide, f'<h2>{m(u.get("full_title", "대본 · The text"))}</h2>']
     for s in u['full']:
         fh.append(f'<h3>{m(s["title"])}</h3><p class="fko has-en" lang="ko">{t(s["ko"])}</p><p class="fen">{t(s["en"])}</p>')
-    qtab = u.get('qa_tab', {'ko': '예상 질문', 'en': 'Q&A'})
+    qtab = u.get('qa_tab', {'ko': 'សំណួរ', 'en': 'Q&A'})
     fh.append(f'<h2>{m(qtab["ko"] + " · " + qtab["en"])}</h2>')
     for b in u['qa']:
         fh.append(f'<h3>{m(b["title"])}</h3>')
@@ -213,7 +213,10 @@ def render(u):
                           + (f'<p class="fsub">{qm}. {t(it["qen"])}</p>' if it.get('qen') else '')
                           + f'<p class="{he("fa", it.get("aen"))}" lang="ko">A. {t(it["a"])}</p>'
                           + (f'<p class="fsub">A. {t(it["aen"])}</p>' if it.get('aen') else '') + '</div>')
-    fh.append(f'<h2>{m(f"단어 · Vocabulary ({vcount})")}</h2>')
+    if KO:
+        fh.append(f'<h2>{m(f"단어 · Vocabulary ({vcount})")}</h2>')
+    else:
+        fh.append(f'<h2>វចនានុក្រម · Vocabulary ({vcount})</h2>')
     for g in u['vocab']:
         fh.append(f'<h3>{m(g["title"])}</h3><div class="fvoc">'
                   + ''.join(f'<div class="fv"><b class="has-en" lang="ko">{t(it["ko"])}</b><span>{t(it["en"])}</span></div>' for it in g['items'])

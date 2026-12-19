@@ -13,6 +13,7 @@ import asyncio
 import io
 import json
 import os
+import re
 import sys
 
 import edge_tts
@@ -67,7 +68,9 @@ def main():
         async def one(text, out):
             async with sem:
                 os.makedirs(os.path.dirname(out), exist_ok=True)
-                await edge_tts.Communicate(text.replace("'", ''), voice, rate='-5%').save(out)
+                # strip only standalone quote marks; keep apostrophes inside contractions (I'm, don't)
+                clean = re.sub(r"(?<![A-Za-z])'|'(?![A-Za-z])", "", text).replace(" / ", ". ")
+                await edge_tts.Communicate(clean, voice, rate='-5%').save(out)
         await asyncio.gather(*(one(t, o) for t, o in todo))
 
     asyncio.run(run())

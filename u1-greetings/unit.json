@@ -26,13 +26,13 @@
   {
    "id": "bye",
    "ko": "Goodbye",
-   "en": "សូមលា",
+   "en": "លាសិនហើយ",
    "color": "#EF7C1C"
   }
  ],
  "spine": {
   "title": "The route · one first meeting",
-  "note": "ការជួបមិត្តរួមការងារថ្មី តាមលំដាប់៖ សួរសុខទុក្ខ → សួរនិងប្រាប់ឈ្មោះ → ប្រាប់ទីក្រុងកំណើត → ចាប់ដៃគ្នា → សូមលា។"
+  "note": "ការជួបមិត្តរួមការងារថ្មី តាមលំដាប់៖ សួរសុខទុក្ខ → សួរនិងប្រាប់ឈ្មោះ → ប្រាប់ទីក្រុងកំណើត → ចាប់ដៃគ្នា → លាសិនហើយ។"
  },
  "explain": {
   "title": "The big picture",
@@ -72,7 +72,7 @@
    "alt": "A speech bubble saying Hi with a small sun",
    "hook": "Hello",
    "ko": "Hello! How are you?",
-   "en": "សួស្ដី! តើលោកអ្នកសុខសប្បាយទេ?",
+   "en": "សួស្ដី! តើអ្នកសុខសប្បាយទេ?",
    "audio": "audio/c1.mp3"
   },
   {
@@ -82,7 +82,7 @@
    "alt": "A simple smiling face",
    "hook": "Fine, thanks",
    "ko": "I'm fine, thank you. And you?",
-   "en": "ខ្ញុំសុខសប្បាយ អរគុណ។ លោកអ្នកវិញ?",
+   "en": "ខ្ញុំសុខសប្បាយ អរគុណ។ ចុះអ្នកវិញ?",
    "audio": "audio/c2.mp3"
   },
   {
@@ -92,7 +92,7 @@
    "alt": "A sun rising over a horizon line",
    "hook": "Good morning",
    "ko": "Good morning! How are you today?",
-   "en": "ជំរាបសួរ! ថ្ងៃនេះលោកអ្នកសុខសប្បាយទេ?",
+   "en": "ជម្រាបសួរ! ថ្ងៃនេះអ្នកសុខសប្បាយទេ?",
    "audio": "audio/c3.mp3"
   },
   {
@@ -102,7 +102,7 @@
    "alt": "A name tag sticker with a blank line for a name",
    "hook": "Your name?",
    "ko": "What is your name?",
-   "en": "តើលោកអ្នកឈ្មោះអ្វី?",
+   "en": "តើអ្នកឈ្មោះអ្វី?",
    "audio": "audio/c4.mp3"
   },
   {
@@ -122,7 +122,7 @@
    "alt": "A map pin over a dotted circle",
    "hook": "Where from?",
    "ko": "Where are you from? — I'm from Phnom Penh.",
-   "en": "តើលោកអ្នកមកពីឯណា? — ខ្ញុំមកពីរាជធានីភ្នំពេញ។",
+   "en": "តើអ្នកមកពីឯណា? — ខ្ញុំមកពីភ្នំពេញ។",
    "audio": "audio/c6.mp3"
   },
   {
@@ -132,7 +132,7 @@
    "alt": "Two hands shaking in a flat pictogram",
    "hook": "Nice to meet you",
    "ko": "Nice to meet you!",
-   "en": "រីករាយដែលបានស្គាល់លោកអ្នក!",
+   "en": "រីករាយដែលបានស្គាល់អ្នក!",
    "audio": "audio/c7.mp3"
   },
   {
@@ -142,7 +142,7 @@
    "alt": "An open door with light coming through",
    "hook": "See you!",
    "ko": "See you tomorrow. Goodbye!",
-   "en": "ជួបគ្នាថ្ងៃស្អែក។ សូមលា!",
+   "en": "ជួបគ្នាថ្ងៃស្អែក។ លាសិនហើយ!",
    "audio": "audio/c8.mp3"
   }
  ],
@@ -168,7 +168,7 @@
      "qaudio": "audio/qt2.mp3",
      "a": "Say: I am fine. Or short: I'm fine.",
      "aen": "និយាយថា៖ I am fine។ ឬខ្លីៗថា I'm fine។",
-     "why": "ភាសាខ្មែរមិនប្រើ am / is / are ទេ។ អង់គ្លេស BE ជាឆ្អឹងខ្នងប្រយោគ ខ្វះមិនបានទេ។",
+     "why": "ភាសាខ្មែរ «ខ្ញុំសុខសប្បាយ» គ្មានកិរិយាទេ តែអង់គ្លេសត្រូវការ am / is / are នៅមុខគុណនាម (fine)។ ប្រយ័ត្ន៖ បើមានកិរិយាសកម្មហើយ (live, work) កុំថែម am ទៀត! (I work — មិនមែន I am work ទេ)។",
      "audio": "audio/at2.mp3"
     },
     {
@@ -179,6 +179,24 @@
      "aen": "Fine, thanks. And you? — ឆ្លើយខ្លីគ្រប់គ្រាន់ហើយ។",
      "why": "អង់គ្លេស How are you ជាការសួរសុខទុក្ខ មិនមែនជាសំណួរពិតអំពីសុខភាពទេ។",
      "audio": "audio/at3.mp3"
+    },
+    {
+     "q": "Can I say 'I am teacher' or 'I am work here'?",
+     "qen": "តើនិយាយ «I am teacher» ឬ «I am work here» បានទេ?",
+     "qaudio": "audio/qt4.mp3",
+     "a": "No. Say: I am a teacher. Or: I work here.",
+     "aen": "មិនត្រូវទេ។ និយាយថា៖ I am a teacher។ ឬ៖ I work here។",
+     "why": "មុខរបរឯកវចនៈត្រូវមាន a / an នាំមុខជានិច្ច (a teacher, an office worker) ព្រោះខ្មែរ «ខ្ញុំជាគ្រូ» គ្មានពាក្យ a ទេ។ ហើយកុំដាក់ am មុខកិរិយាសកម្ម work / live ឱ្យសោះ។",
+     "audio": "audio/at4.mp3"
+    },
+    {
+     "q": "Is 'You live where?' a correct question?",
+     "qen": "តើសួរថា «You live where?» ត្រូវទេ?",
+     "qaudio": "audio/qt5.mp3",
+     "a": "No. Put Where and do first: Where do you live?",
+     "aen": "មិនត្រូវទេ។ ដាក់ Where និង do នៅខាងមុខ៖ Where do you live?",
+     "why": "ភាសាខ្មែរដាក់ពាក្យសំណួរនៅចុងប្រយោគ («អ្នករស់នៅឯណា?») និងថែម «ទេ?» ដោយមិនប្ដូរលំដាប់ពាក្យ។ អង់គ្លេសត្រូវដាក់ពាក្យសំណួរ + do នៅដើមប្រយោគជានិច្ច។",
+     "audio": "audio/at5.mp3"
     }
    ]
   },
@@ -225,21 +243,21 @@
    "items": [
     {
      "q": "Where do you live?",
-     "qen": "តើអ្នកនៅឯណា?",
+     "qen": "តើអ្នករស់នៅឯណា?",
      "qaudio": "audio/qc1.mp3",
      "a": "I live in Phnom Penh, near the Central Market.",
-     "aen": "ខ្ញុំនៅរាជធានីភ្នំពេញ ជិតផ្សារកណ្ដាល។",
-     "check": true,
-     "audio": "audio/ac1.mp3"
+     "aen": "ខ្ញុំរស់នៅភ្នំពេញ ជិតផ្សារធំថ្មី។",
+     "audio": "audio/ac1.mp3",
+     "why": "ប្ដូរដាក់តំបន់ពិតដែលអ្នករស់នៅ។ ចំណាំ៖ Central Market គឺផ្សារធំថ្មី (មិនមែនផ្សារកណ្ដាលទេ)។"
     },
     {
      "q": "What do you do?",
      "qen": "តើអ្នកធ្វើការអ្វី?",
      "qaudio": "audio/qc2.mp3",
      "a": "I work at a cafe in BKK1.",
-     "aen": "ខ្ញុំធ្វើការនៅហាងកាហ្វេមួយ ក្នុង BKK1។",
-     "check": true,
-     "audio": "audio/ac2.mp3"
+     "aen": "ខ្ញុំធ្វើការនៅហាងកាហ្វេមួយ ម្ដុំបឹងកេងកង ១ (BKK1)។",
+     "audio": "audio/ac2.mp3",
+     "why": "សំណួរ What do you do? សួរអំពីការងារ ឬមុខរបរប្រចាំថ្ងៃ (មិនមែន «កំពុងធ្វើអ្វីឥឡូវ» ទេ)។"
     },
     {
      "q": "Can you speak English?",
@@ -292,17 +310,17 @@
     },
     {
      "ko": "good morning",
-     "en": "n. ជំរាបសួរ (ពេលព្រឹក មុនថ្ងៃត្រង់) · «Good morning, teacher!»",
+     "en": "phrase ជម្រាបសួរ / អរុណសួស្ដី (មុនថ្ងៃត្រង់) · «Good morning, everyone!»",
      "audio": "audio/v03.mp3"
     },
     {
      "ko": "good afternoon",
-     "en": "n. ជំរាបសួរ (ពេលរសៀល) · «Good afternoon, sir»",
+     "en": "phrase ជម្រាបសួរ / ទិវាសួស្ដី (ពេលរសៀល) · «Good afternoon, sir»",
      "audio": "audio/v04.mp3"
     },
     {
      "ko": "goodbye",
-     "en": "int. សូមលា · «Goodbye, see you soon!»",
+     "en": "int. លាសិនហើយ / ជម្រាបលា · «Goodbye, see you soon!»",
      "audio": "audio/v05.mp3"
     },
     {
@@ -328,7 +346,7 @@
     },
     {
      "ko": "you",
-     "en": "pron. អ្នក · «Are you OK?»",
+     "en": "pron. អ្នក / បង / លោក (គ្រប់ឋានៈប្រើ you តែមួយ) · «Are you OK?»",
      "audio": "audio/v09.mp3"
     },
     {
@@ -354,17 +372,17 @@
    "items": [
     {
      "ko": "I am",
-     "en": "v. ខ្ញុំ… (ខ្លីៗ I'm) · «I am fine»",
+     "en": "phrase ខ្ញុំគឺជា… / ខ្ញុំ… (ខ្លីៗ I'm) · «I am fine»",
      "audio": "audio/v13.mp3"
     },
     {
      "ko": "she is",
-     "en": "v. នាង… (ខ្លីៗ she's) · «She is nice»",
+     "en": "phrase គាត់/នាង… (ស្ត្រី · ខ្លីៗ she's) · «She is nice»",
      "audio": "audio/v14.mp3"
     },
     {
      "ko": "you are",
-     "en": "v. អ្នក… (ខ្លីៗ you're) · «You are my friend»",
+     "en": "phrase អ្នកគឺជា… / អ្នក… (ខ្លីៗ you're) · «You are my friend»",
      "audio": "audio/v15.mp3"
     },
     {
@@ -395,7 +413,7 @@
     },
     {
      "ko": "please",
-     "en": "int. សូម · «One water, please»",
+     "en": "int. សូម / អញ្ជើញ · «Water, please»",
      "audio": "audio/v20.mp3"
     },
     {
@@ -417,22 +435,22 @@
   {
    "title": "Hello · សួរសុខទុក្ខ",
    "ko": "Hello! How are you? I'm fine, thank you. And you? Good morning! How are you today?",
-   "en": "សួស្ដី! តើលោកអ្នកសុខសប្បាយទេ? ខ្ញុំសុខសប្បាយ អរគុណ។ លោកអ្នកវិញ? ជំរាបសួរ! ថ្ងៃនេះលោកអ្នកសុខសប្បាយទេ?"
+   "en": "សួស្ដី! តើអ្នកសុខសប្បាយទេ? ខ្ញុំសុខសប្បាយ អរគុណ។ ចុះអ្នកវិញ? ជម្រាបសួរ! ថ្ងៃនេះអ្នកសុខសប្បាយទេ?"
   },
   {
    "title": "Names · ប្រាប់ថាអ្នកជាអ្នកណា",
    "ko": "What is your name? My name is Ratha. I am from Cambodia.",
-   "en": "តើលោកអ្នកឈ្មោះអ្វី? ខ្ញុំឈ្មោះ រដ្ឋា។ ខ្ញុំមកពីប្រទេសកម្ពុជា។"
+   "en": "តើអ្នកឈ្មោះអ្វី? ខ្ញុំឈ្មោះ រដ្ឋា។ ខ្ញុំមកពីប្រទេសកម្ពុជា។"
   },
   {
    "title": "Meeting · និយាយសុភាព",
    "ko": "Where are you from? — I'm from Phnom Penh. Nice to meet you!",
-   "en": "តើលោកអ្នកមកពីឯណា? — ខ្ញុំមកពីរាជធានីភ្នំពេញ។ រីករាយដែលបានស្គាល់លោកអ្នក!"
+   "en": "តើអ្នកមកពីឯណា? — ខ្ញុំមកពីភ្នំពេញ។ រីករាយដែលបានស្គាល់អ្នក!"
   },
   {
-   "title": "Goodbye · សូមលា",
+   "title": "Goodbye · លាសិនហើយ",
    "ko": "See you tomorrow. Goodbye!",
-   "en": "ជួបគ្នាថ្ងៃស្អែក។ សូមលា!"
+   "en": "ជួបគ្នាថ្ងៃស្អែក។ លាសិនហើយ!"
   }
  ]
 }
