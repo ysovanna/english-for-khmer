@@ -1,0 +1,438 @@
+{
+ "slug": "u1-greetings",
+ "title_ko": "Greetings & Identity",
+ "title_en": "ការសួរសុខទុក្ខ និងការណែនាំខ្លួន",
+ "subtitle": "Week 1 · your first English conversation",
+ "description": "English for Khmer speakers, unit 1: greet people, say your name and where you are from. 8 picture cards with native English audio, the traps Khmer speakers fall into (I name / I fine), am-is-are practice and 22 words.",
+ "sections": [
+  {
+   "id": "hello",
+   "ko": "Hello",
+   "en": "សួរសុខទុក្ខ",
+   "color": "#0052A4"
+  },
+  {
+   "id": "name",
+   "ko": "Names",
+   "en": "ប្រាប់ថាអ្នកជាអ្នកណា",
+   "color": "#00A84D"
+  },
+  {
+   "id": "meet",
+   "ko": "Meeting",
+   "en": "និយាយសុភាព",
+   "color": "#996CAC"
+  },
+  {
+   "id": "bye",
+   "ko": "Goodbye",
+   "en": "សូមលា",
+   "color": "#EF7C1C"
+  }
+ ],
+ "spine": {
+  "title": "The route · one first meeting",
+  "note": "ការជួបមិត្តរួមការងារថ្មី តាមលំដាប់៖ សួរសុខទុក្ខ → សួរនិងប្រាប់ឈ្មោះ → ប្រាប់ទីក្រុងកំណើត → ចាប់ដៃគ្នា → សូមលា។"
+ },
+ "explain": {
+  "title": "The big picture",
+  "why": "ពាក្យសួរសុខទុក្ខអង់គ្លេស គឺជាប្រយោគខ្លីៗដែលគេប្រើជានិច្ច។ អ្នកមិនត្រូវការវេយ្យាករណ៍ច្រើនទេ គឺត្រឹមចាំមួយ៖ ពេលប្រយោគអង់គ្លេសគ្មានកិរិយាសកម្ម វាត្រូវការ am / is / are។ ភាសាខ្មែរមិនប្រើ am/is/are ទេ តែអង់គ្លេសខ្វះវាមិនបានទេ។",
+  "tiles": [
+   {
+    "img": "img/x-be.svg",
+    "ko": "am · is · are",
+    "en": "ប្រយោគគ្មានកិរិយាសកម្ម ត្រូវការកិរិយា to be",
+    "color": "#996CAC"
+   },
+   {
+    "img": "img/c3-sunrise.svg",
+    "ko": "Morning only",
+    "en": "Good morning ប្រើបានដល់ត្រឹមថ្ងៃត្រង់",
+    "color": "#0052A4"
+   },
+   {
+    "img": "img/c4-tag.svg",
+    "ko": "My name",
+    "en": "ឈ្មោះត្រូវមាន my ឬ your នាំមុខ",
+    "color": "#00A84D"
+   },
+   {
+    "img": "img/x-swap.svg",
+    "ko": "Swap to ask",
+    "en": "ដាក់ BE នៅខាងមុខ ក្លាយជាសំណួរ",
+    "color": "#EF7C1C"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "sec": "hello",
+   "img": "img/c1-bubble.svg",
+   "flat": true,
+   "alt": "A speech bubble saying Hi with a small sun",
+   "hook": "Hello",
+   "ko": "Hello! How are you?",
+   "en": "សួស្ដី! តើលោកអ្នកសុខសប្បាយទេ?",
+   "audio": "audio/c1.mp3"
+  },
+  {
+   "sec": "hello",
+   "img": "img/c2-smile.svg",
+   "flat": true,
+   "alt": "A simple smiling face",
+   "hook": "Fine, thanks",
+   "ko": "I'm fine, thank you. And you?",
+   "en": "ខ្ញុំសុខសប្បាយ អរគុណ។ លោកអ្នកវិញ?",
+   "audio": "audio/c2.mp3"
+  },
+  {
+   "sec": "hello",
+   "img": "img/c3-sunrise.svg",
+   "flat": true,
+   "alt": "A sun rising over a horizon line",
+   "hook": "Good morning",
+   "ko": "Good morning! How are you today?",
+   "en": "ជំរាបសួរ! ថ្ងៃនេះលោកអ្នកសុខសប្បាយទេ?",
+   "audio": "audio/c3.mp3"
+  },
+  {
+   "sec": "name",
+   "img": "img/c4-tag.svg",
+   "flat": true,
+   "alt": "A name tag sticker with a blank line for a name",
+   "hook": "Your name?",
+   "ko": "What is your name?",
+   "en": "តើលោកអ្នកឈ្មោះអ្វី?",
+   "audio": "audio/c4.mp3"
+  },
+  {
+   "sec": "name",
+   "img": "img/c5-card.svg",
+   "flat": true,
+   "alt": "An ID card with a photo box and text lines",
+   "hook": "My name is…",
+   "ko": "My name is Ratha. I am from Cambodia.",
+   "en": "ខ្ញុំឈ្មោះ រដ្ឋា។ ខ្ញុំមកពីប្រទេសកម្ពុជា។",
+   "audio": "audio/c5.mp3"
+  },
+  {
+   "sec": "meet",
+   "img": "img/c7-pin.svg",
+   "flat": true,
+   "alt": "A map pin over a dotted circle",
+   "hook": "Where from?",
+   "ko": "Where are you from? — I'm from Phnom Penh.",
+   "en": "តើលោកអ្នកមកពីឯណា? — ខ្ញុំមកពីរាជធានីភ្នំពេញ។",
+   "audio": "audio/c6.mp3"
+  },
+  {
+   "sec": "meet",
+   "img": "img/c6-handshake.svg",
+   "flat": true,
+   "alt": "Two hands shaking in a flat pictogram",
+   "hook": "Nice to meet you",
+   "ko": "Nice to meet you!",
+   "en": "រីករាយដែលបានស្គាល់លោកអ្នក!",
+   "audio": "audio/c7.mp3"
+  },
+  {
+   "sec": "bye",
+   "img": "img/c8-door.svg",
+   "flat": true,
+   "alt": "An open door with light coming through",
+   "hook": "See you!",
+   "ko": "See you tomorrow. Goodbye!",
+   "en": "ជួបគ្នាថ្ងៃស្អែក។ សូមលា!",
+   "audio": "audio/c8.mp3"
+  }
+ ],
+ "qa": [
+  {
+   "title": "Traps · Khmer habits",
+   "small": "អានមុនគេ",
+   "note": "ប្រយោគ ៣ ដែលជនជាតិខ្មែរច្រើននិយាយខុស និងវិធីនិយាយដែលត្រូវ។",
+   "kind": "trap",
+   "items": [
+    {
+     "q": "Is 'I name Ratha' correct?",
+     "qen": "តើ «I name Ratha» ត្រូវទេ?",
+     "qaudio": "audio/qt1.mp3",
+     "a": "No. Say: My name is Ratha.",
+     "aen": "មិនត្រូវទេ។ និយាយថា៖ My name is Ratha.",
+     "why": "ភាសាខ្មែរ «ឈ្មោះខ្ញុំ រដ្ឋា» មិនប្រើ my និងមិនត្រូវការកិរិយាទេ។ អង់គ្លេសត្រូវការទាំងពីរ៖ my + is។",
+     "audio": "audio/at1.mp3"
+    },
+    {
+     "q": "Can I say 'I fine'?",
+     "qen": "តើនិយាយ «I fine» បានទេ?",
+     "qaudio": "audio/qt2.mp3",
+     "a": "Say: I am fine. Or short: I'm fine.",
+     "aen": "និយាយថា៖ I am fine។ ឬខ្លីៗថា I'm fine។",
+     "why": "ភាសាខ្មែរមិនប្រើ am / is / are ទេ។ អង់គ្លេស BE ជាឆ្អឹងខ្នងប្រយោគ ខ្វះមិនបានទេ។",
+     "audio": "audio/at2.mp3"
+    },
+    {
+     "q": "How do I answer 'How are you'?",
+     "qen": "តើឆ្លើយ «How are you» ម៉េច?",
+     "qaudio": "audio/qt3.mp3",
+     "a": "Fine, thanks. And you? — a short answer is enough.",
+     "aen": "Fine, thanks. And you? — ឆ្លើយខ្លីគ្រប់គ្រាន់ហើយ។",
+     "why": "អង់គ្លេស How are you ជាការសួរសុខទុក្ខ មិនមែនជាសំណួរពិតអំពីសុខភាពទេ។",
+     "audio": "audio/at3.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Grammar · am is are",
+   "small": "កិរិយាតែមួយ មានរូបបី",
+   "note": "ជ្រើសរើសត្រឹមតែមួយ៖ I → am។ he/she/it → is។ you/we/they → are។",
+   "kind": "gram",
+   "items": [
+    {
+     "q": "Which one: I am Ratha, or I is Ratha?",
+     "qen": "តើមួយណាត្រូវ៖ I am Ratha ឬ I is Ratha?",
+     "qaudio": "audio/qg1.mp3",
+     "a": "I am Ratha. Short: I'm Ratha.",
+     "aen": "I am Ratha។ ខ្លីៗ៖ I'm Ratha។",
+     "why": "I ត្រូវប្រើជាមួយ am តែប៉ុណ្ណោះ។",
+     "audio": "audio/ag1.mp3"
+    },
+    {
+     "q": "She are my friend, or she is my friend?",
+     "qen": "She are my friend ឬ she is my friend?",
+     "qaudio": "audio/qg2.mp3",
+     "a": "She is my friend. He is nice. It is a cafe.",
+     "aen": "She is my friend។ He is nice។ It is a cafe។",
+     "why": "he / she / it ប្រើ is។",
+     "audio": "audio/ag2.mp3"
+    },
+    {
+     "q": "Are you from Cambodia?",
+     "qen": "ឆ្លើយសំណួរនេះ៖ Are you from Cambodia?",
+     "qaudio": "audio/qg3.mp3",
+     "a": "Yes, I am. / No, I'm not.",
+     "aen": "បាទ/ចាស ខ្ញុំមែន។ / ទេ មិនមែនទេ។",
+     "why": "សំណួរដាក់ BE មុខ I/you។ ឆ្លើយខ្លីត្រូវទុក BE នៅ (Yes, I am.) កុំឆ្លើយតែ Yes, I។",
+     "audio": "audio/ag3.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Real questions · at work and at a cafe",
+   "small": "ឆ្លើយក្នុងចិត្ត រួចស្ដាប់",
+   "note": "សំណួរពិតដែលគេតែងសួរ ក្នុងការជួបគ្នាលើកដំបូង។",
+   "kind": "qa",
+   "items": [
+    {
+     "q": "Where do you live?",
+     "qen": "តើអ្នកនៅឯណា?",
+     "qaudio": "audio/qc1.mp3",
+     "a": "I live in Phnom Penh, near the Central Market.",
+     "aen": "ខ្ញុំនៅរាជធានីភ្នំពេញ ជិតផ្សារកណ្ដាល។",
+     "check": true,
+     "audio": "audio/ac1.mp3"
+    },
+    {
+     "q": "What do you do?",
+     "qen": "តើអ្នកធ្វើការអ្វី?",
+     "qaudio": "audio/qc2.mp3",
+     "a": "I work at a cafe in BKK1.",
+     "aen": "ខ្ញុំធ្វើការនៅហាងកាហ្វេមួយ ក្នុង BKK1។",
+     "check": true,
+     "audio": "audio/ac2.mp3"
+    },
+    {
+     "q": "Can you speak English?",
+     "qen": "តើអ្នកនិយាយភាសាអង់គ្លេសបានទេ?",
+     "qaudio": "audio/qc3.mp3",
+     "a": "A little. I am learning every day.",
+     "aen": "បន្ដិច។ ខ្ញុំកំពុងរៀនជារៀងរាល់ថ្ងៃ។",
+     "audio": "audio/ac3.mp3"
+    }
+   ]
+  },
+  {
+   "title": "When you are stuck",
+   "small": "ប្រយោគសង្គ្រោះ ៣",
+   "note": "និយាយបីប្រយោគនេះ គេនឹងជួយអ្នកភ្លាម។",
+   "kind": "surv",
+   "items": [
+    {
+     "ko": "Sorry, can you repeat that?",
+     "en": "សុំទោស និយាយម្ដងទៀតបានទេ?",
+     "audio": "audio/s1.mp3"
+    },
+    {
+     "ko": "I don't understand.",
+     "en": "ខ្ញុំមិនយល់ទេ។",
+     "audio": "audio/s2.mp3"
+    },
+    {
+     "ko": "How do you say this in English?",
+     "en": "ពាក្យនេះជាភាសាអង់គ្លេស និយាយថាម៉េច?",
+     "audio": "audio/s3.mp3"
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "title": "Greetings · សួរសុខទុក្ខ",
+   "color": "#0052A4",
+   "items": [
+    {
+     "ko": "hello",
+     "en": "int. សួស្ដី · «Hello, everyone!»",
+     "audio": "audio/v01.mp3"
+    },
+    {
+     "ko": "hi",
+     "en": "int. ហាយ (សួរសុខទុក្ខមិនផ្លូវការ) · «Hi, Ratha!»",
+     "audio": "audio/v02.mp3"
+    },
+    {
+     "ko": "good morning",
+     "en": "n. ជំរាបសួរ (ពេលព្រឹក មុនថ្ងៃត្រង់) · «Good morning, teacher!»",
+     "audio": "audio/v03.mp3"
+    },
+    {
+     "ko": "good afternoon",
+     "en": "n. ជំរាបសួរ (ពេលរសៀល) · «Good afternoon, sir»",
+     "audio": "audio/v04.mp3"
+    },
+    {
+     "ko": "goodbye",
+     "en": "int. សូមលា · «Goodbye, see you soon!»",
+     "audio": "audio/v05.mp3"
+    },
+    {
+     "ko": "see you later",
+     "en": "phrase ជួបគ្នាពេលក្រោយ · «Bye! See you later»",
+     "audio": "audio/v06.mp3"
+    }
+   ]
+  },
+  {
+   "title": "People & names · មនុស្ស និងឈ្មោះ",
+   "color": "#00A84D",
+   "items": [
+    {
+     "ko": "name",
+     "en": "n. ឈ្មោះ · «my name»",
+     "audio": "audio/v07.mp3"
+    },
+    {
+     "ko": "I",
+     "en": "pron. ខ្ញុំ · «I am Ratha»",
+     "audio": "audio/v08.mp3"
+    },
+    {
+     "ko": "you",
+     "en": "pron. អ្នក · «Are you OK?»",
+     "audio": "audio/v09.mp3"
+    },
+    {
+     "ko": "my",
+     "en": "det. របស់ខ្ញុំ · «my friend»",
+     "audio": "audio/v10.mp3"
+    },
+    {
+     "ko": "friend",
+     "en": "n. មិត្តភក្ដិ · «good friend»",
+     "audio": "audio/v11.mp3"
+    },
+    {
+     "ko": "coworker",
+     "en": "n. មិត្តរួមការងារ · «new coworker»",
+     "audio": "audio/v12.mp3"
+    }
+   ]
+  },
+  {
+   "title": "am · is · are",
+   "color": "#996CAC",
+   "items": [
+    {
+     "ko": "I am",
+     "en": "v. ខ្ញុំ… (ខ្លីៗ I'm) · «I am fine»",
+     "audio": "audio/v13.mp3"
+    },
+    {
+     "ko": "she is",
+     "en": "v. នាង… (ខ្លីៗ she's) · «She is nice»",
+     "audio": "audio/v14.mp3"
+    },
+    {
+     "ko": "you are",
+     "en": "v. អ្នក… (ខ្លីៗ you're) · «You are my friend»",
+     "audio": "audio/v15.mp3"
+    },
+    {
+     "ko": "from",
+     "en": "prep. មកពី · «from Cambodia»",
+     "audio": "audio/v16.mp3"
+    },
+    {
+     "ko": "yes, I am",
+     "en": "phrase បាទ/ចាស ខ្ញុំមែន · ឆ្លើយសំណួរ «Are you…?»",
+     "audio": "audio/v17.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Polite words · ពាក្យសុភាព",
+   "color": "#EF7C1C",
+   "items": [
+    {
+     "ko": "thank you",
+     "en": "int. អរគុណ · «Thank you very much»",
+     "audio": "audio/v18.mp3"
+    },
+    {
+     "ko": "sorry",
+     "en": "int. សុំទោស · «Sorry, I don't understand»",
+     "audio": "audio/v19.mp3"
+    },
+    {
+     "ko": "please",
+     "en": "int. សូម · «One water, please»",
+     "audio": "audio/v20.mp3"
+    },
+    {
+     "ko": "you're welcome",
+     "en": "phrase មិនអីទេ · ឆ្លើយ «thank you»",
+     "audio": "audio/v21.mp3"
+    },
+    {
+     "ko": "nice to meet you",
+     "en": "phrase រីករាយដែលបានស្គាល់ · និយាយពេលជួបគ្នាលើកដំបូង",
+     "audio": "audio/v22.mp3"
+    }
+   ]
+  }
+ ],
+ "full_title": "One first meeting · ការណែនាំខ្លួនលើកដំបូង",
+ "published": "2026-12-19",
+ "full": [
+  {
+   "title": "Hello · សួរសុខទុក្ខ",
+   "ko": "Hello! How are you? I'm fine, thank you. And you? Good morning! How are you today?",
+   "en": "សួស្ដី! តើលោកអ្នកសុខសប្បាយទេ? ខ្ញុំសុខសប្បាយ អរគុណ។ លោកអ្នកវិញ? ជំរាបសួរ! ថ្ងៃនេះលោកអ្នកសុខសប្បាយទេ?"
+  },
+  {
+   "title": "Names · ប្រាប់ថាអ្នកជាអ្នកណា",
+   "ko": "What is your name? My name is Ratha. I am from Cambodia.",
+   "en": "តើលោកអ្នកឈ្មោះអ្វី? ខ្ញុំឈ្មោះ រដ្ឋា។ ខ្ញុំមកពីប្រទេសកម្ពុជា។"
+  },
+  {
+   "title": "Meeting · និយាយសុភាព",
+   "ko": "Where are you from? — I'm from Phnom Penh. Nice to meet you!",
+   "en": "តើលោកអ្នកមកពីឯណា? — ខ្ញុំមកពីរាជធានីភ្នំពេញ។ រីករាយដែលបានស្គាល់លោកអ្នក!"
+  },
+  {
+   "title": "Goodbye · សូមលា",
+   "ko": "See you tomorrow. Goodbye!",
+   "en": "ជួបគ្នាថ្ងៃស្អែក។ សូមលា!"
+  }
+ ]
+}

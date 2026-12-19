@@ -1,0 +1,432 @@
+{
+ "slug": "l0-foundations",
+ "title_ko": "Foundations · Letters & Sounds",
+ "title_en": "មូលដ្ឋាន · អក្សរ និងសំឡេង",
+ "subtitle": "Before you speak: the alphabet, tricky sounds, spelling, 4 grammar rules",
+ "description": "The pre-speaking lesson for Khmer speakers: English letters vs sounds (cat/cake, ship/sheep), the th and v no Khmer letter can write, how to spell your name at the airport, and the 4 rules that stop 80% of beginner mistakes. 11 cards with native audio.",
+ "sections": [
+  {
+   "id": "sounds",
+   "ko": "Letters & Sounds",
+   "en": "ឈ្មោះអក្សរ ≠ សំឡេង",
+   "color": "#0052A4"
+  },
+  {
+   "id": "tricky",
+   "ko": "Tricky Sounds",
+   "en": "សំឡេងដែលខ្មែរគ្មាន",
+   "color": "#EF7C1C"
+  },
+  {
+   "id": "spell",
+   "ko": "Spell It",
+   "en": "បញ្ចុលអក្សរ",
+   "color": "#00A84D"
+  },
+  {
+   "id": "rules",
+   "ko": "Four Rules",
+   "en": "ច្បាប់ ៤",
+   "color": "#996CAC"
+  }
+ ],
+ "spine": {
+  "title": "The route · your first English lesson",
+  "note": "តាមលំដាប់៖ ស្គាល់អក្សរ → ហាត់សំឡេងដែលខ្មែរគ្មានអក្សរ → បញ្ចុលឈ្មោះរបស់អ្នក → និយាយប្រយោគដោយច្បាប់ ៤។"
+ },
+ "explain": {
+  "title": "The big picture",
+  "why": "អក្សរខ្មែរបញ្ចេញសំឡេងតាមអក្សរ គឺឃើញអក្សរដឹងសំឡេងភ្លាម។ អក្សរអង់គ្លេសវិញ មួយអក្សរអាចមានច្រើនសំឡេង (a នៅ cat, cake, car)។ ដូច្នេះ កុំរៀនតែអក្សរ — ត្រូវរៀនសំឡេងរបស់ពាក្យ។",
+  "tiles": [
+   {
+    "img": "img/c1-blocks.svg",
+    "ko": "26 letters, 5 vowels",
+    "en": "មានស្រៈ ៥ គឺ A E I O U",
+    "color": "#0052A4"
+   },
+   {
+    "img": "img/c2-wand.svg",
+    "ko": "Silent e",
+    "en": "e ស្ងាត់ធ្វើឱ្យស្រៈអានតាមឈ្មោះ (cat → cake)",
+    "color": "#0052A4"
+   },
+   {
+    "img": "img/c3-boat-sheep.svg",
+    "ko": "Short vs long",
+    "en": "i ខ្លី និង ee វែង មានន័យខុសគ្នា",
+    "color": "#EF7C1C"
+   },
+   {
+    "img": "img/c4-tongue.svg",
+    "ko": "th has no Khmer twin",
+    "en": "អណ្ដាតរវាងធ្មេញ — មិនមែន ស ឬ ទ ទេ",
+    "color": "#EF7C1C"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "sec": "sounds",
+   "img": "img/c1-blocks.svg",
+   "flat": true,
+   "alt": "Three alphabet blocks showing A, B and a vowel star",
+   "hook": "26 letters",
+   "ko": "English has twenty-six letters. Five are vowels: A E I O U.",
+   "en": "អង់គ្លេសមាន ២៦ អក្សរ។ ក្នុងនោះ ៥ ជាស្រៈ៖ A E I O U។",
+   "audio": "audio/c1.mp3"
+  },
+  {
+   "sec": "sounds",
+   "img": "img/c2-wand.svg",
+   "flat": true,
+   "alt": "A magic wand with sparkles over the letter e",
+   "hook": "Silent e",
+   "ko": "In cat, a is short. In cake, the silent e makes a say its name.",
+   "en": "នៅពាក្យ cat ស្រៈ a មានសំឡេងខ្លី។ នៅពាក្យ cake អក្សរ e នៅចុងគ្មានសំឡេង ប៉ុន្តែធ្វើឱ្យ a អានតាមឈ្មោះរបស់វា។",
+   "audio": "audio/c2.mp3"
+  },
+  {
+   "sec": "sounds",
+   "img": "img/c3-boat-sheep.svg",
+   "flat": true,
+   "alt": "A small ship on waves beside a white sheep",
+   "hook": "Ship ≠ Sheep",
+   "ko": "Ship and sheep are different words. Short i — long ee.",
+   "en": "ពាក្យ ship និង sheep ខុសគ្នាទាំងសំឡេង និងន័យ។ i ខ្លី — ee វែង។",
+   "audio": "audio/c3.mp3"
+  },
+  {
+   "sec": "tricky",
+   "img": "img/c4-tongue.svg",
+   "flat": true,
+   "alt": "An open mouth with the tongue touching the teeth",
+   "hook": "th",
+   "ko": "Think and this use th. Put your tongue between your teeth.",
+   "en": "ពាក្យ Think និង this ប្រើ th។ ដាក់អណ្ដាតរបស់អ្នករវាងធ្មេញ។",
+   "audio": "audio/c4.mp3"
+  },
+  {
+   "sec": "tricky",
+   "img": "img/c5-lips.svg",
+   "flat": true,
+   "alt": "Lips with the lower lip touching the upper teeth",
+   "hook": "v not វ",
+   "ko": "Very uses v. Put your bottom lip on your top teeth, then let the air out.",
+   "en": "ពាក្យ Very ប្រើ v។ ដាក់បបូរមាត់ក្រោមប៉ះធ្មេញលើ រួចផុសខ្យល់ចេញ — មិនមែនអក្សរ វ ខ្មែរទេ។",
+   "audio": "audio/c5.mp3"
+  },
+  {
+   "sec": "spell",
+   "img": "img/c6-plane.svg",
+   "flat": true,
+   "alt": "An airplane leaving a dotted trail of letter tiles R A T H A",
+   "hook": "Spell your name",
+   "ko": "How do you spell your name? — R-A-T-H-A. Say the letter names.",
+   "en": "តើឈ្មោះអ្នកបញ្ចុលម៉េច? — R-A-T-H-A។ និយាយឈ្មោះអក្សរ មិនមែនសំឡេងអក្សរទេ។",
+   "audio": "audio/c6.mp3"
+  },
+  {
+   "sec": "spell",
+   "img": "img/c7-tiles.svg",
+   "flat": true,
+   "alt": "Three letter tiles reading sh, ch and th",
+   "hook": "Two letters, one sound",
+   "ko": "Sh, ch, th — two letters, one sound. Shop. Chair. Thin.",
+   "en": "sh, ch, th — អក្សរពីរ សំឡេងតែមួយ។ Shop។ Chair។ Thin។",
+   "audio": "audio/c7.mp3"
+  },
+  {
+   "sec": "rules",
+   "img": "img/c8-svo.svg",
+   "flat": true,
+   "alt": "Three sentence blocks labelled I, drink, water in a row",
+   "hook": "Rule 1 · SVO",
+   "ko": "Rule one: who + does + what. I drink water.",
+   "en": "ច្បាប់ទីមួយ៖ អ្នកណា + ធ្វើ + អ្វី។ I drink water. ខ្ញុំផឹកទឹក។",
+   "audio": "audio/c8.mp3"
+  },
+  {
+   "sec": "rules",
+   "img": "img/c9-bridge.svg",
+   "flat": true,
+   "alt": "A small bridge with planks labelled am, is, are over a gap",
+   "hook": "Rule 2 · BE",
+   "ko": "Rule two: no action verb? Then use am, is or are. I am fine.",
+   "en": "ច្បាប់ទីពីរ៖ គ្មានកិរិយាសកម្មទេ? ក៏ត្រូវការ am, is ឬ are។ I am fine។",
+   "audio": "audio/c9.mp3"
+  },
+  {
+   "sec": "rules",
+   "img": "img/c10-phones.svg",
+   "flat": true,
+   "alt": "Two phones with a highlighted letter s between them",
+   "hook": "Rule 3 · plural -s",
+   "ko": "Rule three: one phone, two phones. Many things need an s.",
+   "en": "ច្បាប់ទីបី៖ ទូរសព្ទមួយ phone ពីរទូ phones។ ច្រើនត្រូវការ s។",
+   "audio": "audio/c10.mp3"
+  },
+  {
+   "sec": "rules",
+   "img": "img/c11-qmark.svg",
+   "flat": true,
+   "alt": "A large question mark with a small Do badge",
+   "hook": "Rule 4 · questions",
+   "ko": "Rule four: for a question, move BE first or add Do. Are you Ratha? Do you work here?",
+   "en": "ច្បាប់ទីបួន៖ សំណួរត្រូវដាក់ BE មុខ ឬបន្ថែម Do។ Are you Ratha? Do you work here?",
+   "audio": "audio/c11.mp3"
+  }
+ ],
+ "qa": [
+  {
+   "title": "Traps · reading English like Khmer",
+   "small": "អានមុនគេ",
+   "note": "អ្នកចាប់ផ្ដើមភាគច្រើនអានអង់គ្លេសដូចអក្សរខ្មែរ គឺអានតាមអក្សរទាំងអស់។ នេះជាអ្វីដែលត្រូវដឹង។",
+   "kind": "trap",
+   "items": [
+    {
+     "q": "Do I pronounce every letter in English?",
+     "qen": "តើខ្ញុំត្រូវបញ្ចេញសំឡេងគ្រប់អក្សរនៅអង់គ្លេសទេ?",
+     "qaudio": "audio/qt1.mp3",
+     "a": "No. Some letters are silent: cake, know, hour.",
+     "aen": "ទេ។ មានអក្សរខ្លះមិនបញ្ចេញសំឡេង៖ cake, know, hour។",
+     "why": "អក្សរខ្មែរបញ្ចេញសំឡេងគ្រប់តួ តែអង់គ្លេសមានអក្សរស្ងាត់។ រៀនសំឡេងពាក្យទាំងមូល កុំអានតាមតួម្ដងមួយៗ។",
+     "audio": "audio/at1.mp3"
+    },
+    {
+     "q": "Is the letter W called double-u or wuh?",
+     "qen": "តើអក្សរ W ឈ្មោះ double-u ឬ wuh?",
+     "qaudio": "audio/qt2.mp3",
+     "a": "Its name is double-u. Its sound in water is /w/.",
+     "aen": "ឈ្មោះរបស់វាគឺ double-u។ សំឡេងរបស់វានៅពាក្យ water គឺ /w/។",
+     "why": "ឈ្មោះអក្សរ (letter name) និងសំឡេងអក្សរ (sound) ខុសគ្នា — នេះជាគន្លឹះរបស់មេរៀននេះ។",
+     "audio": "audio/at2.mp3"
+    },
+    {
+     "q": "Can I write English sounds with Khmer letters?",
+     "qen": "តើខ្ញុំអាចសរសេរសំឡេងអង់គ្លេសដោយអក្សរខ្មែរបានទេ?",
+     "qaudio": "audio/qt3.mp3",
+     "a": "Only as a quick note. Long-term, trust the IPA and your ears.",
+     "aen": "បានតែជាកំណត់បណ្ដោះអាសន្ន។ រយៈពេលវែង សូមទុកចិត្ត IPA និងត្រចៀករបស់អ្នក។",
+     "why": "ការសរសេរ «ហែវ» ជំនួស heavy ធ្វើឱ្យសំឡេងខុសកាន់តែច្រើន។ ស្ដាប់អូឌីយ៉ូរបស់ពាក្យនីមួយៗជំនួសវិញ។",
+     "audio": "audio/at3.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Grammar · the four rules, drilled",
+   "small": "ឆ្លើយក្នុងចិត្ត រួចស្ដាប់",
+   "note": "ច្បាប់ទាំង ៤ ហាត់ម្ដងទៀត ជាមួយឧទាហរណ៍ថ្មី។",
+   "kind": "gram",
+   "items": [
+    {
+     "q": "Which is right: I am fine, or I fine?",
+     "qen": "តើមួយណាត្រូវ៖ I am fine ឬ I fine?",
+     "qaudio": "audio/qg1.mp3",
+     "a": "I am fine. The sentence needs the verb am.",
+     "aen": "I am fine។ ប្រយោគត្រូវការកិរិយា am។",
+     "why": "ភាសាខ្មែរ «ខ្ញុំសុខសប្បាយ» គ្មានកិរិយាទេ តែអង់គ្លេសត្រូវការ។",
+     "audio": "audio/ag1.mp3"
+    },
+    {
+     "q": "One book, or two book?",
+     "qen": "តើមួយណាត្រូវ៖ one book ឬ two book?",
+     "qaudio": "audio/qg2.mp3",
+     "a": "Two books. More than one — add s.",
+     "aen": "Two books។ ច្រើនជាងមួយ — បន្ថែម s។",
+     "why": "ភាសាខ្មែរដាក់លេខនៅក្រោយពាក្យ («សៀវភៅពីរ») ហើយមិនបន្ថែម s ទេ — អង់គ្លេសត្រូវការ s។",
+     "audio": "audio/ag2.mp3"
+    },
+    {
+     "q": "Make a question: You are Ratha.",
+     "qen": "បង្កើតសំណួរពី៖ You are Ratha.",
+     "qaudio": "audio/qg3.mp3",
+     "a": "Are you Ratha? — move Are to the front.",
+     "aen": "Are you Ratha? — ដាក់ Are នៅខាងមុខ។",
+     "why": "សំណួរជាមួយ BE៖ ដាក់ BE នៅដើមប្រយោគ។",
+     "audio": "audio/ag3.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Real questions · spelling at work",
+   "small": "ពេលគេសុំឈ្មោះ ឬអ៊ីមែល",
+   "note": "សំណួរពិតនៅពេលគេត្រូវការឈ្មោះ ឬអ៊ីមែលរបស់អ្នក។",
+   "kind": "qa",
+   "items": [
+    {
+     "q": "How do you spell your last name?",
+     "qen": "តើគោត្តនាមអ្នកបញ្ចុលម៉េច?",
+     "qaudio": "audio/qc1.mp3",
+     "a": "S-O-K. Sok.",
+     "aen": "S-O-K។ Sok។",
+     "check": true,
+     "audio": "audio/ac1.mp3"
+    },
+    {
+     "q": "What is the first letter of your city?",
+     "qen": "តើអក្សរដំបូងនៃទីក្រុងអ្នកគឺអ្វី?",
+     "qaudio": "audio/qc2.mp3",
+     "a": "P. Phnom Penh starts with P-H.",
+     "aen": "P។ Phnom Penh ចាប់ផ្ដើមដោយ P-H។",
+     "why": "ជាក់ស្ដែង Ph អានជាសំឡេង /f/ (ដូចជា phone, alphabet)។",
+     "audio": "audio/ac2.mp3"
+    },
+    {
+     "q": "Is your email all small letters?",
+     "qen": "តើអ៊ីមែលរបស់អ្នក ជាអក្សរតូចទាំងអស់ទេ?",
+     "qaudio": "audio/qc3.mp3",
+     "a": "Yes, all small letters. Email is not case-sensitive.",
+     "aen": "បាទ/ចាស អក្សរតូចទាំងអស់។ អ៊ីមែលមិនប្រកាន់អក្សរធំ ឬតូចទេ។",
+     "audio": "audio/ac3.mp3"
+    }
+   ]
+  },
+  {
+   "title": "When you are stuck · letters edition",
+   "small": "ប្រយោគសង្គ្រោះ ៣",
+   "note": "ពេលមិនដឹងសំឡេង ឬអក្សរ ប្រើបីប្រយោគនេះ។",
+   "kind": "surv",
+   "items": [
+    {
+     "ko": "How do you spell that?",
+     "en": "តើវាបញ្ចុលម៉េច?",
+     "audio": "audio/s1.mp3"
+    },
+    {
+     "ko": "Can you say that again, more slowly?",
+     "en": "តើនិយាយម្ដងទៀត ឱ្យកាន់តែយឺតបានទេ?",
+     "audio": "audio/s2.mp3"
+    },
+    {
+     "ko": "What does this word mean?",
+     "en": "ពាក្យនេះមានន័យថាម៉េច?",
+     "audio": "audio/s3.mp3"
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "title": "Letters & words · អក្សរ និងពាក្យ",
+   "color": "#0052A4",
+   "items": [
+    {
+     "ko": "letter",
+     "en": "n. អក្សរ · «the first letter»",
+     "audio": "audio/v01.mp3"
+    },
+    {
+     "ko": "vowel",
+     "en": "n. ស្រៈ · «A E I O U are vowels»",
+     "audio": "audio/v02.mp3"
+    },
+    {
+     "ko": "consonant",
+     "en": "n. ព្យញ្ជនៈ · «b, k, t are consonants»",
+     "audio": "audio/v03.mp3"
+    },
+    {
+     "ko": "sound",
+     "en": "n. សំឡេង · «a short vowel sound»",
+     "audio": "audio/v04.mp3"
+    },
+    {
+     "ko": "spell",
+     "en": "v. បញ្ចុលអក្សរ · «How do you spell it?»",
+     "audio": "audio/v05.mp3"
+    },
+    {
+     "ko": "word",
+     "en": "n. ពាក្យ · «a new word»",
+     "audio": "audio/v06.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Tricky sounds · សំឡេងពិបាក",
+   "color": "#EF7C1C",
+   "items": [
+    {
+     "ko": "think",
+     "en": "/θ/ គិត — អណ្ដាតរវាងធ្មេញ · «I think so»",
+     "audio": "audio/v07.mp3"
+    },
+    {
+     "ko": "this",
+     "en": "/ð/ នេះ — មានសំឡេង · «this way, please»",
+     "audio": "audio/v08.mp3"
+    },
+    {
+     "ko": "ship",
+     "en": "n. កប៉ាល់តូច · i ខ្លី /ɪ/ · «a small ship»",
+     "audio": "audio/v09.mp3"
+    },
+    {
+     "ko": "sheep",
+     "en": "n. ចៀស · ee វែង /iː/ · «a white sheep»",
+     "audio": "audio/v10.mp3"
+    },
+    {
+     "ko": "very",
+     "en": "adv. ណាស់ — v ប៉ះធ្មេញ · «very good»",
+     "audio": "audio/v11.mp3"
+    },
+    {
+     "ko": "water",
+     "en": "n. ទឹក — w បង្គុំបបូរមាត់ · «a glass of water»",
+     "audio": "audio/v12.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Classroom words · ពាក្យក្នុងថ្នាក់",
+   "color": "#00A84D",
+   "items": [
+    {
+     "ko": "again",
+     "en": "adv. ម្ដងទៀត · «say it again»",
+     "audio": "audio/v13.mp3"
+    },
+    {
+     "ko": "slowly",
+     "en": "adv. យឺតៗ · «speak slowly, please»",
+     "audio": "audio/v14.mp3"
+    },
+    {
+     "ko": "repeat",
+     "en": "v. និយាយឡើងវិញ · «Repeat after me»",
+     "audio": "audio/v15.mp3"
+    },
+    {
+     "ko": "mean",
+     "en": "v. សំដៅថា · «What does it mean?»",
+     "audio": "audio/v16.mp3"
+    }
+   ]
+  }
+ ],
+ "full_title": "Your first English lesson · មេរៀនអង់គ្លេសដំបូងរបស់អ្នក",
+ "published": "2026-12-18",
+ "full": [
+  {
+   "title": "Letters & Sounds · ឈ្មោះអក្សរ ≠ សំឡេង",
+   "ko": "English has twenty-six letters. Five are vowels: A E I O U. In cat, a is short. In cake, the silent e makes a say its name. Ship and sheep are different words. Short i — long ee.",
+   "en": "អង់គ្លេសមាន ២៦ អក្សរ។ ក្នុងនោះ ៥ ជាស្រៈ៖ A E I O U។ នៅពាក្យ cat ស្រៈ a មានសំឡេងខ្លី។ នៅពាក្យ cake អក្សរ e នៅចុងគ្មានសំឡេង ប៉ុន្តែធ្វើឱ្យ a អានតាមឈ្មោះរបស់វា។ ពាក្យ ship និង sheep ខុសគ្នាទាំងសំឡេង និងន័យ។ i ខ្លី — ee វែង។"
+  },
+  {
+   "title": "Tricky Sounds · សំឡេងដែលខ្មែរគ្មាន",
+   "ko": "Think and this use th. Put your tongue between your teeth. Very uses v. Put your bottom lip on your top teeth, then let the air out.",
+   "en": "ពាក្យ Think និង this ប្រើ th។ ដាក់អណ្ដាតរបស់អ្នករវាងធ្មេញ។ ពាក្យ Very ប្រើ v។ ដាក់បបូរមាត់ក្រោមប៉ះធ្មេញលើ រួចផុសខ្យល់ចេញ — មិនមែនអក្សរ វ ខ្មែរទេ។"
+  },
+  {
+   "title": "Spell It · បញ្ចុលអក្សរ",
+   "ko": "How do you spell your name? — R-A-T-H-A. Say the letter names. Sh, ch, th — two letters, one sound. Shop. Chair. Thin.",
+   "en": "តើឈ្មោះអ្នកបញ្ចុលម៉េច? — R-A-T-H-A។ និយាយឈ្មោះអក្សរ មិនមែនសំឡេងអក្សរទេ។ sh, ch, th — អក្សរពីរ សំឡេងតែមួយ។ Shop។ Chair។ Thin។"
+  },
+  {
+   "title": "Four Rules · ច្បាប់ ៤",
+   "ko": "Rule one: who + does + what. I drink water. Rule two: no action verb? Then use am, is or are. I am fine. Rule three: one phone, two phones. Many things need an s. Rule four: for a question, move BE first or add Do. Are you Ratha? Do you work here?",
+   "en": "ច្បាប់ទីមួយ៖ អ្នកណា + ធ្វើ + អ្វី។ I drink water. ខ្ញុំផឹកទឹក។ ច្បាប់ទីពីរ៖ គ្មានកិរិយាសកម្មទេ? ក៏ត្រូវការ am, is ឬ are។ I am fine។ ច្បាប់ទីបី៖ ទូរសព្ទមួយ phone ពីរទូ phones។ ច្រើនត្រូវការ s។ ច្បាប់ទីបួន៖ សំណួរត្រូវដាក់ BE មុខ ឬបន្ថែម Do។ Are you Ratha? Do you work here?"
+  }
+ ]
+}
