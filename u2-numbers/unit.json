@@ -99,7 +99,7 @@
    "sec": "time",
    "img": "img/c4-clock.svg",
    "flat": true,
-   "alt": "A clock showing half past three",
+   "alt": "A clock at 3:30",
    "hook": "What time?",
    "ko": "It's three-thirty.",
    "en": "ម៉ោងបីកន្លះ។",
@@ -119,7 +119,7 @@
    "sec": "money",
    "img": "img/c6-usd.svg",
    "flat": true,
-   "alt": "A two dollar bill and a half coin on a cafe table",
+   "alt": "A two dollar bill and a half-dollar coin on a cafe table",
    "hook": "Price",
    "ko": "It's two dollars fifty.",
    "en": "ពីរដុល្លារហាសិប។",
@@ -185,7 +185,7 @@
      "qen": "«I start work 8 o'clock» ត្រូវទេ?",
      "qaudio": "audio/qt4.mp3",
      "a": "Almost: I start work at eight o'clock. Clock → at · day → on · part of day → in.",
-     "aen": "ជិតត្រូវហើយ៖ I start work at eight o'clock។ ម៉ោង → at · ថ្ងៃ → on · កំឡុងពេលថ្ងៃ → in។",
+     "aen": "ជិតត្រូវហើយ៖ I start work at eight o'clock។ ម៉ោង → at · ថ្ងៃ → on · (ព្រឹក/រសៀល/ល្ងាច) → in។",
      "why": "ភាសាខ្មែរដាក់ពេលវេលានាំមុខ ឬតាមក្រោយ ដោយគ្មានបុព្វបទ។ អង់គ្លេសបំបែក at/on/in តាមប្រភេទពេលវេលា។",
      "audio": "audio/at4.mp3"
     },
@@ -255,7 +255,7 @@
      "qen": "អ្នកធ្វើការម៉ោងប៉ុន្មាន?",
      "qaudio": "audio/aq2.mp3",
      "a": "At seven-thirty in the morning.",
-     "aen": "ម៉ោង ៧ និង ៣០ នាទីព្រឹក។",
+     "aen": "ម៉ោង ៧ និង ៣០ នាទី (ព្រឹក)។",
      "why": "at + ម៉ោង · in the morning = ព្រឹក។",
      "audio": "audio/ac2.mp3"
     },
@@ -270,11 +270,11 @@
     },
     {
      "q": "What is your name, and how do you spell it? What is your phone number?",
-     "qen": "តើអ្នកឈ្មោះអ្វី បរិយាយរបៀបណា? និងលេខទូរសព្ទប៉ុន្មាន?",
+     "qen": "តើអ្នកឈ្មោះអ្វី ប្រកបអក្សរយ៉ាងម៉េច? និងលេខទូរសព្ទប៉ុន្មាន?",
      "qaudio": "audio/aq4.mp3",
      "a": "My name is Ratha — R-A-T-H-A. My phone number is 012 345 678.",
      "aen": "ខ្ញុំឈ្មោះ រដ្ឋា។ លេខទូរសព្ទ ០១២ ៣៤៥ ៦៧៨។",
-     "why": "ត្រឡប់វិញពី U1 (ឈ្មោះ) និង L0 (បរិយាយអក្សរ + ទូរសព្ទ)។",
+     "why": "ត្រឡប់វិញពី U1 (ឈ្មោះ) និង L0 (ប្រកបអក្សរ + ទូរសព្ទ)។",
      "audio": "audio/ac4.mp3"
     },
     {
@@ -289,7 +289,7 @@
    ]
   },
   {
-   "title": "When stuck · ពេលទប់មិនបាន",
+   "title": "When stuck · ពេលនិយាយមិនចេះរីង",
    "small": "ប្រយោគសង្គ្រោះ",
    "kind": "surv",
    "note": "និយាយប្រយោគទាំងនេះនៅពេលអ្នកមិនទាន់យល់។",
