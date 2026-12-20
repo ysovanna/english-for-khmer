@@ -1,0 +1,485 @@
+{
+ "slug": "u3-food",
+ "title_ko": "Cafe, Market & Food",
+ "title_en": "កាហ្វេ ផ្សារ និងអាហារ",
+ "subtitle": "Week 3 · ordering, offering and eating out",
+ "description": "ឯកតាទី ៣ សម្រាប់អ្នកនិយាយភាសាខ្មែរ៖ បញ្ជាទិញនៅហាងកាហ្វេ ផ្សារ និងឈុតអាហារ។ 8 picture cards + native audio, the traps Khmer speakers fall into (*I want, *coffee ice, *You like coffee?), some/any in offers and 24 words.",
+ "sections": [
+  {
+   "id": "cafe",
+   "ko": "At the Cafe",
+   "en": "ហាងកាហ្វេ",
+   "color": "#0052A4"
+  },
+  {
+   "id": "food",
+   "ko": "Daily Food",
+   "en": "ម្ហូបប្រចាំថ្ងៃ",
+   "color": "#00A835"
+  },
+  {
+   "id": "market",
+   "ko": "At the Market",
+   "en": "នៅផ្សារ",
+   "color": "#EF7F1E"
+  },
+  {
+   "id": "likes",
+   "ko": "Likes & Offers",
+   "en": "ចូលចិត្ត និងអញ្ជើញ",
+   "color": "#996CAC"
+  }
+ ],
+ "spine": {
+  "title": "The route · a day of eating out",
+  "note": "ដំណើរមួយថ្ងៃ៖ បញ្ជាកាហ្វេ → សុំស្ករតិច និងខ្ចប់យកទៅ → នំបញ្ចុក និងទឹកមួយដប → អាហារថ្ងៃត្រង់ → សួរគុណភាពផ្លែឈើ → ទម្ងន់ និងតម្លៃ → សួរអ្នកចូលចិត្ត → អញ្ជើញ។"
+ },
+ "explain": {
+  "title": "The big picture · រូបភាពធំ",
+  "why": "ការបញ្ជាទិញជាភាសាអង់គ្លេសមានចំណុចពិសេស ៣៖ សុភាពមកពីពាក្យ Can I have… please (ខ្មែរ «ខ្ញុំចង់បាន/យក» ប្រើបានត្រឹមតែនៅខ្មែរប៉ុណ្ណោះ) · ពាក្យរៀបលក្ខណៈដាក់នាំមុខឈ្មោះ (iced coffee មិនមែន *coffee ice ទេ) · របស់រាប់មិនបានជាច្រើន (water, rice, bread) ត្រូវការកញ្ចប់វាស់ដូច a bowl of, a bottle of។",
+  "tiles": [
+   {
+    "img": "img/x-frame.svg",
+    "ko": "Can I have …, please?",
+    "en": "ស៊ុមបញ្ជាទិញសុភាព — កុំនិយាយ *I want / *Give me",
+    "color": "#0052A4"
+   },
+   {
+    "img": "img/x-flip.svg",
+    "ko": "iced coffee",
+    "en": "ពាក្យរៀបលក្ខណៈដាក់នាំមុខ ផ្ទុយពីខ្មែរ",
+    "color": "#EF7F1E"
+   },
+   {
+    "img": "img/x-bowl.svg",
+    "ko": "a bowl of · a bottle of",
+    "en": "ទឹក បាយ នំ រាប់មិនបាន — ត្រូវការថាស ឬដប",
+    "color": "#00A835"
+   },
+   {
+    "img": "img/x-spicy.svg",
+    "ko": "spicy ≠ hot",
+    "en": "ហិរ = spicy · ក្ដៅ (ភ្លើង/ទឹកក្ដៅ) = hot",
+    "color": "#D64541"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "sec": "cafe",
+   "img": "img/c1-coffee.svg",
+   "flat": true,
+   "alt": "An iced coffee cup with milk swirling in",
+   "hook": "Ordering",
+   "ko": "Good morning! Can I have an iced coffee with milk, please?",
+   "en": "ជម្រាបសួរ! សុំកាហ្វេទឹកកកដាក់ទឹកដោះគោមួយបានទេ?",
+   "audio": "audio/c1.mp3"
+  },
+  {
+   "sec": "cafe",
+   "img": "img/c2-mods.svg",
+   "flat": true,
+   "alt": "A takeaway cup with a small spoon and few ice cubes",
+   "hook": "Less & to go",
+   "ko": "Less sugar and less ice, please — to go.",
+   "en": "ស្ករតិច និងទឹកកកតិច — ខ្ចប់យកទៅ។",
+   "audio": "audio/c2.mp3"
+  },
+  {
+   "sec": "food",
+   "img": "img/c3-bowl.svg",
+   "flat": true,
+   "alt": "A bowl of rice noodles next to a bottle of water",
+   "hook": "Bowls & bottles",
+   "ko": "Can I have a bowl of rice noodles and a bottle of water, please?",
+   "en": "សុំនំបញ្ចុកមួយថាស និងទឹកមួយដបបានទេ?",
+   "audio": "audio/c3.mp3"
+  },
+  {
+   "sec": "food",
+   "img": "img/c4-plate.svg",
+   "flat": true,
+   "alt": "A plate with rice, a fish and a small salad bowl",
+   "hook": "Lunch",
+   "ko": "I eat rice, fresh fish and salad. It's very delicious!",
+   "en": "ខ្ញុំញ៉ាំបាយ ត្រីស្រស់ និងសាឡាត់។ ឆ្ងាញ់ណាស់!",
+   "audio": "audio/c4.mp3"
+  },
+  {
+   "sec": "market",
+   "img": "img/c5-mango.svg",
+   "flat": true,
+   "alt": "Three ripe mangoes with a green check mark",
+   "hook": "Ripe?",
+   "ko": "Excuse me — are these mangoes ripe and sweet?",
+   "en": "សុំទោស — ផ្លែស្វាយទាំងនេះទុំ និងផ្អែមទេ?",
+   "audio": "audio/c5.mp3"
+  },
+  {
+   "sec": "market",
+   "img": "img/c6-bundle.svg",
+   "flat": true,
+   "alt": "A market bag of mangoes beside a ten thousand riel note",
+   "hook": "Bundle deal",
+   "ko": "Two kilos, please! That's ten thousand riel.",
+   "en": "យកពីរគីឡូ! នោះដប់ពាន់រៀល។",
+   "audio": "audio/c6.mp3"
+  },
+  {
+   "sec": "likes",
+   "img": "img/c7-chili.svg",
+   "flat": true,
+   "alt": "A red chili pepper with a small flame",
+   "hook": "Likes",
+   "ko": "Do you like spicy food? — Yes, I do!",
+   "en": "តើអ្នកចូលចិត្តអាហារហិរទេ? — បាទ/ចាស ចូលចិត្ត!",
+   "audio": "audio/c7.mp3"
+  },
+  {
+   "sec": "likes",
+   "img": "img/c8-offer.svg",
+   "flat": true,
+   "alt": "A cup of tea beside a scoop of ice cream",
+   "hook": "Offers",
+   "ko": "Would you like some ice cream? — Yes, please!",
+   "en": "តើអ្នកចង់បានការ៉េមបន្ដិចទេ? — អរគុណ យក!",
+   "audio": "audio/c8.mp3"
+  }
+ ],
+ "qa": [
+  {
+   "title": "Traps · Khmer habits",
+   "small": "អានមុនគេ",
+   "kind": "trap",
+   "note": "ប្រយោគ ៥ ដែលជនជាតិខ្មែរច្រើននិយាយខុសពេលបញ្ជាទិញ និងវិធីនិយាយដែលត្រូវ។",
+   "items": [
+    {
+     "q": "Is 'I want an iced coffee' wrong?",
+     "qen": "«I want an iced coffee» ខុសទេ?",
+     "qaudio": "audio/qt1.mp3",
+     "a": "Grammar is fine — but it sounds rude at the counter. Say: Can I have an iced coffee, please?",
+     "aen": "វេយ្យាករណ៍ត្រូវ តែស្ដាប់ទៅមិនសុភាពនៅកន្លែងបញ្ជាទិញ។ និយាយថា៖ Can I have an iced coffee, please?",
+     "why": "ខ្មែរ «ខ្ញុំចង់បាន/យក» សុភាពបានដោយសារពាក្យបន្ថែម ផង/ណា៎ និងពាក្យហៅ បង/មីង។ អង់គ្លេសត្រូវការ Can I have… please ជំនួសវិញ។",
+     "audio": "audio/at1.mp3"
+    },
+    {
+     "q": "Is 'coffee ice' correct?",
+     "qen": "«coffee ice» ត្រូវទេ?",
+     "qaudio": "audio/qt2.mp3",
+     "a": "No — the describing word comes first: iced coffee, fried rice, fresh fish.",
+     "aen": "មិនត្រូវទេ។ ពាក្យរៀបលក្ខណៈដាក់នាំមុខ៖ iced coffee, fried rice, fresh fish។",
+     "why": "ខ្មែរដាក់លក្ខណៈតាមក្រោយឈ្មោះ (កាហ្វេទឹកកក បាយឆា)។ អង់គ្លេសផ្ទុយគ្នា — នេះជាទម្លាប់ខុសដែលកើតញឹកញាប់បំផុត។",
+     "audio": "audio/at2.mp3"
+    },
+    {
+     "q": "Can I have any water? — correct?",
+     "qen": "«Can I have any water?» ត្រូវទេ?",
+     "qaudio": "audio/qt3.mp3",
+     "a": "In requests and offers use some: Can I have some water?",
+     "aen": "ពេលសុំ និងអញ្ជើញ ប្រើ some៖ Can I have some water?",
+     "why": "ខ្មែរគ្មានការបែងចែក some/any ទេ។ អង់គ្លេស៖ some សម្រាប់សុំ/អញ្ជើញ · any សម្រាប់បដិសេធ និងសួរថាមានឬអត់ (Do you have any…?)។",
+     "audio": "audio/at3.mp3"
+    },
+    {
+     "q": "You like coffee? — correct?",
+     "qen": "«You like coffee?» ត្រូវទេ?",
+     "qaudio": "audio/qt4.mp3",
+     "a": "Almost — add do: Do you like coffee? Answer: Yes, I do. / No, I don't.",
+     "aen": "ជិតត្រូវហើយ — បន្ថែម do៖ Do you like coffee? ឆ្លើយថា៖ Yes, I do. / No, I don't។",
+     "why": "ខ្មែរសួរដោយដាក់ ទេ/អត់ នៅចុង គ្មានពាក្យជំនួយទេ។ អង់គ្លេសត្រូវការ do នាំមុខ និងឆ្លើយដោយ do វិញ (កុំនិយាយ *Yes, I like)។",
+     "audio": "audio/at4.mp3"
+    },
+    {
+     "q": "This mango sweet — correct?",
+     "qen": "«This mango sweet» ត្រូវទេ?",
+     "qaudio": "audio/qt5.mp3",
+     "a": "No — keep is: This mango is sweet. And too = ពេក (លើសមិនល្អ): It's too spicy.",
+     "aen": "មិនត្រូវទេ។ រក្សា is៖ This mango is sweet។ ហើយ too = ពេក (លើសដែលមិនល្អ)៖ It's too spicy។",
+     "why": "ខ្មែរប្រើគុណនាមជាកិរិយាដោយមិនប្រើ is (*I fine ពី U1)។ អង់គ្លេសត្រូវការ is/are នៅមុខគុណនាម · too (ពេក) ≠ very (ណាស់)។",
+     "audio": "audio/at5.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Practice · លំហាត់",
+   "small": "ជ្រើសរើសចម្លើយ",
+   "kind": "gram",
+   "note": "ស្ដាប់ រួចជ្រើសរើសចម្លើយត្រូវក្នុងចិត្ត។",
+   "items": [
+    {
+     "q": "an water or a bottle of water?",
+     "qen": "ជ្រើសរើស៖ an water ឬ a bottle of water?",
+     "qaudio": "audio/qg1.mp3",
+     "a": "A bottle of water.",
+     "aen": "A bottle of water (ទឹករាប់មិនបាន ត្រូវការដប)។",
+     "why": "water, rice, bread រាប់មិនបាន · a/an ដាក់បានតែមុខរបស់រាប់បាន។",
+     "audio": "audio/ag1.mp3"
+    },
+    {
+     "q": "គេអញ្ជើញ៖ 'Would you like some tea?' — Yes, I do or Yes, please?",
+     "qen": "គេអញ្ជើញ តើឆ្លើយមួយណា?",
+     "qaudio": "audio/qg2.mp3",
+     "a": "Yes, please! (or No, thank you.)",
+     "aen": "Yes, please! (ឬ No, thank you។)",
+     "why": "សំណួរអញ្ជើញ (Would you like…?) ឆ្លើយ yes/no + please/thank you · សំណួរចូលចិត្ត (Do you like…?) ឆ្លើយ Yes, I do។",
+     "audio": "audio/ag2.mp3"
+    },
+    {
+     "q": "ទឹកក្ដៅ — hot water or spicy water?",
+     "qen": "ជ្រើសរើស៖ ទឹកក្ដៅ ជាភាសាអង់គ្លេសអ្វី?",
+     "qaudio": "audio/qg3.mp3",
+     "a": "Hot water. Spicy is only for food.",
+     "aen": "Hot water។ Spicy = ហិរ (សម្រាប់អាហារ)។",
+     "why": "អង់គ្លេសប្រើ hot ពីរយ៉ាងកន្លែង តែ spicy សម្រាប់តែហិរប៉ុណ្ណោះ។",
+     "audio": "audio/ag3.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Real questions · សំណួរពិត",
+   "small": "គេនឹងសួរអ្នកបែបនេះ",
+   "kind": "qa",
+   "note": "សំណួរពិតនៅហាងកាហ្វេ និងនៅផ្សារ។ មានលំហាត់ត្រឡប់វិញពី U1/U2។",
+   "items": [
+    {
+     "q": "For here or to go?",
+     "qen": "ញ៉ាំនៅទីនេះ ឬយកទៅ?",
+     "qaudio": "audio/aq1.mp3",
+     "a": "To go, please.",
+     "aen": "ខ្ចប់យកទៅ។",
+     "why": "សំណួរស្តាប់ដែលគេសួរជានិច្ចនៅហាង — ឆ្លើយត្រឹម To go / For here។",
+     "audio": "audio/ac1.mp3"
+    },
+    {
+     "q": "How much is that?",
+     "qen": "តម្លៃប៉ុន្មាន?",
+     "qaudio": "audio/aq2.mp3",
+     "a": "It's two dollars fifty — or ten thousand riel.",
+     "aen": "ពីរដុល្លារហាសិប ឬដប់ពាន់រៀល។",
+     "why": "ត្រឡប់វិញពី U2 (តម្លៃ + ម៉ឺន = ten thousand)។",
+     "audio": "audio/ac2.mp3"
+    },
+    {
+     "q": "Anything else?",
+     "qen": "មានអ្វីទៀតទេ?",
+     "qaudio": "audio/aq3.mp3",
+     "a": "That's all, thank you!",
+     "aen": "អស់ហើយ អរគុណ!",
+     "why": "ពាក្យបិទបញ្ជាទិញសុភាពដែលងាយជាងគេ។",
+     "audio": "audio/ac3.mp3"
+    },
+    {
+     "q": "Do you like our iced coffee?",
+     "qen": "អ្នកចូលចិត្តកាហ្វេទឹកកករបស់យើងទេ?",
+     "qaudio": "audio/aq4.mp3",
+     "a": "Yes, I do! It's very delicious.",
+     "aen": "បាទ/ចាស ចូលចិត្ត! ឆ្ងាញ់ណាស់។",
+     "why": "ត្រឡប់វិញពី L0 (very) + ចម្លើយ do ពី trap 4 · កុំនិយាយ *Yes, I like។",
+     "audio": "audio/ac4.mp3"
+    },
+    {
+     "q": "Do you have any ripe mangoes?",
+     "qen": "មានផ្លែស្វាយទុំទេ?",
+     "qaudio": "audio/aq5.mp3",
+     "a": "Yes! Two kilos for ten thousand riel.",
+     "aen": "មាន! ពីរគីឡូ ដប់ពាន់រៀល។",
+     "why": "any ប្រើពេលសួរថាមានឬអត់ · តម្លៃកញ្ចប់ត្រឡប់ពី U2 card 8។",
+     "audio": "audio/ac5.mp3"
+    }
+   ]
+  },
+  {
+   "title": "When stuck · ពេលនិយាយមិនចេះរីង",
+   "small": "ប្រយោគសង្គ្រោះ",
+   "kind": "surv",
+   "note": "និយាយប្រយោគទាំងនេះនៅពេលអ្នកត្រូវការជំនួយ។",
+   "items": [
+    {
+     "ko": "Excuse me — can I have the bill, please?",
+     "en": "សុំគិតលុយបានទេ?",
+     "audio": "audio/s1.mp3"
+    },
+    {
+     "ko": "Is it spicy? I don't like spicy food.",
+     "en": "វាហិរទេ? ខ្ញុំមិនចូលចិត្តអាហារហិរទេ។",
+     "audio": "audio/s2.mp3"
+    },
+    {
+     "ko": "Sorry, can you say the price again?",
+     "en": "សុំទោស និយាយតម្លៃម្ដងទៀតបានទេ?",
+     "audio": "audio/s3.mp3"
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "title": "Café & Drinks · ភេសជ្ជៈ",
+   "color": "#0052A4",
+   "items": [
+    {
+     "ko": "iced coffee",
+     "en": "n. កាហ្វេទឹកកក (រាប់បានជាកែវ) · an iced coffee, please",
+     "audio": "audio/v01.mp3"
+    },
+    {
+     "ko": "tea",
+     "en": "n. តែ (រាប់មិនបាន) · a cup of tea",
+     "audio": "audio/v02.mp3"
+    },
+    {
+     "ko": "milk",
+     "en": "n. ទឹកដោះគោ (រាប់មិនបាន) · with milk",
+     "audio": "audio/v03.mp3"
+    },
+    {
+     "ko": "sugar",
+     "en": "n. ស្ករ (រាប់មិនបាន) · less sugar / no sugar (សូរស័ព្ទដើម sh មិនមែន s)",
+     "audio": "audio/v04.mp3"
+    },
+    {
+     "ko": "ice",
+     "en": "n. ទឹកកក (រាប់មិនបាន) · less ice, please (ice ≠ eye — សូរស័ព្ទ s ចុង)",
+     "audio": "audio/v05.mp3"
+    },
+    {
+     "ko": "ice cream",
+     "en": "n. ការ៉េម (រាប់មិនបាន) · ICE cream (លើកសំឡេងនៅ ICE)",
+     "audio": "audio/v06.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Staples · អាហារប្រចាំ",
+   "color": "#00A835",
+   "items": [
+    {
+     "ko": "rice",
+     "en": "n. បាយ (ឆ្អិន) / អង្ករ (ឆៅ) — រាប់មិនបាន · fried rice បាយឆា",
+     "audio": "audio/v07.mp3"
+    },
+    {
+     "ko": "noodles",
+     "en": "n.pl. មី / គុយទាវ / នំបញ្ចុក · a bowl of rice noodles (នំបញ្ចុក មិនមែន cake ទេ)",
+     "audio": "audio/v08.mp3"
+    },
+    {
+     "ko": "soup",
+     "en": "n. ស៊ុប (រាប់មិនបាន) · hot noodle soup (សម្ល = ម្ហូបខ្មែរញ៉ាំជាមួយបាយ)",
+     "audio": "audio/v09.mp3"
+    },
+    {
+     "ko": "bread",
+     "en": "n. នំប៉័ង (រាប់មិនបាន — *two breads ✗) · a loaf of bread",
+     "audio": "audio/v10.mp3"
+    },
+    {
+     "ko": "fish",
+     "en": "n. ត្រី (ជាអាហារ រាប់មិនបាន) · fresh fish and rice",
+     "audio": "audio/v11.mp3"
+    },
+    {
+     "ko": "salad",
+     "en": "n. សាឡាត់ · a small salad (អាន SA-lad មិនអានតាមបែបបារាំង)",
+     "audio": "audio/v12.mp3"
+    },
+    {
+     "ko": "mango",
+     "en": "n. ផ្លែស្វាយ (mangoes) · two kilos of ripe mangoes",
+     "audio": "audio/v13.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Ordering & Likes · ការបញ្ជា",
+   "color": "#EF7F1E",
+   "items": [
+    {
+     "ko": "eat",
+     "en": "v. ញ៉ាំ / ហូប (សុភាព៖ ពិសា) · eat breakfast",
+     "audio": "audio/v14.mp3"
+    },
+    {
+     "ko": "drink",
+     "en": "v. ផឹក (របស់រាវតែប៉ុណ្ណោះ — ញ៉ាំកាហ្វេ = drink coffee កុំនិយាយ *eat coffee) · drink water",
+     "audio": "audio/v15.mp3"
+    },
+    {
+     "ko": "like",
+     "en": "v. ចូលចិត្ត · Do you like spicy food?",
+     "audio": "audio/v16.mp3"
+    },
+    {
+     "ko": "some",
+     "en": "det. (ប្រើពេលសុំ ឬអញ្ជើញ — គ្មានពាក្យខ្មែរតែមួយទេ) · Would you like some tea?",
+     "audio": "audio/v17.mp3"
+    },
+    {
+     "ko": "bottle",
+     "en": "n. ដប · a bottle of water (កុំនិយាយ *an water)",
+     "audio": "audio/v18.mp3"
+    },
+    {
+     "ko": "to go",
+     "en": "phr. ខ្ចប់យកទៅ · to go, please",
+     "audio": "audio/v19.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Tastes & Quality · រសជាតិ",
+   "color": "#996CAC",
+   "items": [
+    {
+     "ko": "fresh",
+     "en": "adj. ស្រស់ · fresh fish",
+     "audio": "audio/v20.mp3"
+    },
+    {
+     "ko": "ripe",
+     "en": "adj. ទុំ · Are they ripe? (រក្សា are) · ripe mangoes",
+     "audio": "audio/v21.mp3"
+    },
+    {
+     "ko": "spicy",
+     "en": "adj. ហិរ · too spicy (មិនមែន hot ទេ)",
+     "audio": "audio/v22.mp3"
+    },
+    {
+     "ko": "sweet",
+     "en": "adj. ផ្អែម · less sweet / very sweet",
+     "audio": "audio/v23.mp3"
+    },
+    {
+     "ko": "delicious",
+     "en": "adj. ឆ្ងាញ់ (ខ្មែរប្រើជាកិរិយា — អង់គ្លេសត្រូវការ is) · very delicious (កុំនិយាយ *too delicious)",
+     "audio": "audio/v24.mp3"
+    }
+   ]
+  }
+ ],
+ "full_title": "A day of eating out · ថ្ងៃមួយនៃការញ៉ាំក្រៅផ្ទះ",
+ "published": "2026-12-21",
+ "full": [
+  {
+   "title": "At the Cafe · ហាងកាហ្វេ",
+   "ko": "Good morning! Can I have an iced coffee with milk, please? Less sugar and less ice, please — to go.",
+   "en": "ជម្រាបសួរ! សុំកាហ្វេទឹកកកដាក់ទឹកដោះគោមួយបានទេ? ស្ករតិច និងទឹកកកតិច — ខ្ចប់យកទៅ។"
+  },
+  {
+   "title": "Daily Food · ម្ហូបប្រចាំថ្ងៃ",
+   "ko": "Can I have a bowl of rice noodles and a bottle of water, please? I eat rice, fresh fish and salad. It's very delicious!",
+   "en": "សុំនំបញ្ចុកមួយថាស និងទឹកមួយដបបានទេ? ខ្ញុំញ៉ាំបាយ ត្រីស្រស់ និងសាឡាត់។ ឆ្ងាញ់ណាស់!"
+  },
+  {
+   "title": "At the Market · នៅផ្សារ",
+   "ko": "Excuse me — are these mangoes ripe and sweet? Two kilos, please! That's ten thousand riel.",
+   "en": "សុំទោស — ផ្លែស្វាយទាំងនេះទុំ និងផ្អែមទេ? យកពីរគីឡូ! នោះដប់ពាន់រៀល។"
+  },
+  {
+   "title": "Likes & Offers · ចូលចិត្ត និងអញ្ជើញ",
+   "ko": "Do you like spicy food? — Yes, I do! Would you like some ice cream? — Yes, please!",
+   "en": "តើអ្នកចូលចិត្តអាហារហិរទេ? — បាទ/ចាស ចូលចិត្ត! តើអ្នកចង់បានការ៉េមបន្ដិចទេ? — អរគុណ យក!"
+  }
+ ]
+}
