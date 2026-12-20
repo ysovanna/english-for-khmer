@@ -72,7 +72,7 @@
    "alt": "An alarm clock at 6:30 with a rising sun",
    "hook": "Wake up",
    "ko": "I usually wake up at six-thirty in the morning.",
-   "en": "ខ្ញុំក្រោកពីគេងម៉ោង ៦:៣០ នាទីព្រឹកជាទម្លាប់។",
+   "en": "ខ្ញុំក្រោកពីគេងម៉ោង ៦:៣០ ព្រឹក ជាទម្លាប់។",
    "audio": "audio/c1.mp3"
   },
   {
@@ -154,8 +154,8 @@
    "note": "ប្រយោគ ៥ ដែលជនជាតិខ្មែរច្រើននិយាយខុសពេលនិយាយពីទម្លាប់ និងគ្រួសារ។",
    "items": [
     {
-     "q": "Is 'I am go to work' correct?",
-     "qen": "«I am go to work» ត្រូវទេ?",
+     "q": "Habit sentences — need am/is/are? Yes or no?",
+     "qen": "ប្រយោគទម្លាប់ ត្រូវការ am/is/are ឬអត់?",
      "qaudio": "audio/qt1.mp3",
      "a": "No — habits take NO be: I go to work. Keep be only for feelings and jobs: I'm tired. She's a nurse.",
      "aen": "មិនត្រូវទេ។ កិរិយាទម្លាប់ គ្មាន be៖ I go to work។ ទុក be សម្រាប់អារម្មណ៍ និងវិជ្ជាជីវៈប៉ុណ្ណោះ៖ I'm tired. She's a nurse។",
@@ -190,7 +190,7 @@
      "audio": "audio/at4.mp3"
     },
     {
-     "q": "*I go always · *I always busy — what's wrong?",
+     "q": "I go always · I always busy — what's wrong?",
      "qen": "«I go always» និង «I always busy» ខុសត្រង់ណា?",
      "qaudio": "audio/qt5.mp3",
      "a": "Say: I always go… (before the action) · I'm always busy (after am).",
@@ -207,7 +207,7 @@
    "note": "ស្ដាប់ រួចជ្រើសរើសចម្លើយត្រូវក្នុងចិត្ត។",
    "items": [
     {
-     "q": "អស់ហេតុថ្ងៃចន្ទ៖ I tired ឬ I'm tired?",
+     "q": "ថ្ងៃចន្ទ៖ I tired ឬ I'm tired?",
      "qen": "ជ្រើសរើស៖ I tired ឬ I'm tired?",
      "qaudio": "audio/qg1.mp3",
      "a": "I'm tired. Feelings need am/is/are.",
@@ -230,7 +230,7 @@
      "qaudio": "audio/qg3.mp3",
      "a": "My mother's shop. Use of for things: a bowl of noodles.",
      "aen": "My mother's shop។ ប្រើ of សម្រាប់របស់មិនមានជីវិត៖ a bowl of noodles (U3)។",
-     "why": "ខ្មែរដាក់ «របស់» នាំមុខចៅហាមិក — អង់គ្លេសមនុស្សប្រើ 's ហើយត្រូវសូរឱ្យឮ។",
+     "why": "ខ្មែរដាក់ «របស់» នាំមុខម្ចាស់របស់វា — អង់គ្លេសមនុស្សប្រើ 's ហើយត្រូវសូរឱ្យឮ។",
      "audio": "audio/ag3.mp3"
     }
    ]
@@ -270,7 +270,7 @@
     },
     {
      "q": "Can I have an iced coffee to go?",
-     "qen": "(តួជាអ្នកលក់!) គេសុំកាហ្វេ — ឆ្លើយដូចម្ដៃ?",
+     "qen": "(តួជាអ្នកលក់!) គេសុំកាហ្វេ — ឆ្លើយដូចម្ដាយ?",
      "qaudio": "audio/aq4.mp3",
      "a": "Ten thousand riel by QR, please!",
      "aen": "ដប់ពាន់រៀល បង់ QR។",
@@ -281,7 +281,7 @@
      "q": "Tell me about your family and your day.",
      "qen": "និយាយពីគ្រួសារ និងថ្ងៃរបស់អ្នក (D28 capstone)",
      "qaudio": "audio/aq5.mp3",
-     "a": "My name is Ratha. I work at a cafe from eight to five. My sister is a nurse. I usually eat breakfast at seven…",
+     "a": "My name is Ratha. I work at a cafe from eight to five with my coworker Sok. My sister is a nurse. I usually eat breakfast at seven…",
      "aen": "ខ្ញុំឈ្មោះ រដ្ឋា។ ខ្ញុំធ្វើការនៅហាងកាហ្វេពី ៨ ដល់ ៥។ ប្អូនស្រីខ្ញុំជាគ្រូពេទ្យ។ ខ្ញុំតែងតែញ៉ាំអាហារព្រឹកម៉ោង ៧…",
      "why": "ម៉ូដែលម៉ូណូឡូក D28៖ អត្តសញ្ញាណ (U1) → ការងារ/គ្រួសារ (U4) → ម៉ោង (U2) → អាហារ (U3)។",
      "audio": "audio/ac5.mp3"
@@ -406,7 +406,7 @@
    "items": [
     {
      "ko": "work",
-     "en": "v./n. ធ្វើការ / ការងារ (គ្មាន *to works!) · work from eight to five",
+     "en": "v./n. ធ្វើការ / ការងារ (គ្មាន *to works!) · work from eight to five · break at noon",
      "audio": "audio/v16.mp3"
     },
     {
@@ -464,7 +464,7 @@
   {
    "title": "Morning & Habits · ពេលព្រឹក និងទម្លាប់",
    "ko": "I usually wake up at six-thirty in the morning. I always eat breakfast and drink iced coffee, then I go to work at seven-thirty.",
-   "en": "ខ្ញុំក្រោកពីគេងម៉ោង ៦:៣០ នាទីព្រឹកជាទម្លាប់។ ខ្ញុំតែងតែញ៉ាំអាហារពេលព្រឹក និងផឹកកាហ្វេទឹកកក រួចទៅធ្វើការម៉ោង ៧:៣០។"
+   "en": "ខ្ញុំក្រោកពីគេងម៉ោង ៦:៣០ ព្រឹក ជាទម្លាប់។ ខ្ញុំតែងតែញ៉ាំអាហារពេលព្រឹក និងផឹកកាហ្វេទឹកកក រួចទៅធ្វើការម៉ោង ៧:៣០។"
   },
   {
    "title": "Work Hours & Feelings · ម៉ោងធ្វើការ និងអារម្មណ៍",

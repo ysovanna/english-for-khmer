@@ -112,10 +112,10 @@ b = (rect(20, 34, 96, 34, BLUE, 8) + txt(68, 55, "I'm tired · She's a nurse", 1
 svg("x-belane.svg", b)
 
 # tiles — three -s sounds
-b = (txt(50, 60, "works", 17, RED) + '<path d="M34 72 q8 6 16 0 q8 6 16 0" stroke="%s" stroke-width="2.5" fill="none"/>' % RED + txt(50, 92, "hiss សស", 11, GREY, weight="normal") +
-     txt(120, 60, "comes", 17, PURPLE) + '<path d="M104 72 q8 6 16 0 q8 6 16 0" stroke="%s" stroke-width="3.5" fill="none"/>' % PURPLE + txt(120, 92, "buzz ឝ៝", 11, GREY, weight="normal") +
+b = (txt(50, 60, "works", 17, RED) + '<path d="M34 72 q8 6 16 0 q8 6 16 0" stroke="%s" stroke-width="2.5" fill="none"/>' % RED + txt(50, 92, "hiss", 11, GREY, weight="normal") +
+     txt(120, 60, "comes", 17, PURPLE) + '<path d="M104 72 q8 6 16 0 q8 6 16 0" stroke="%s" stroke-width="3.5" fill="none"/>' % PURPLE + txt(120, 92, "buzz", 11, GREY, weight="normal") +
      txt(192, 60, "washes", 17, ORANGE) + rect(178, 68, 28, 12, ORANGE, 4) + txt(192, 92, "+1 clap", 11, GREY, weight="normal") +
-     txt(120, 130, "-s មាន ៣ សំឡេង — ត្រូវសូរឱ្យឮ!", 13, INK))
+     txt(120, 130, "-s ៣ សំឡេង · -s លោតទៅពាក្យក្រោយ: works_at wakes_up", 13, INK))
 svg("x-s3.svg", b)
 
 # tiles — does steals the -s
