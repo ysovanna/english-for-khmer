@@ -92,7 +92,7 @@
    "alt": "A bowl of rice noodles next to a bottle of water",
    "hook": "Bowls & bottles",
    "ko": "Can I have a bowl of rice noodles and a bottle of water, please?",
-   "en": "សុំនំបញ្ចុកមួយថាស និងទឹកមួយដបបានទេ?",
+   "en": "សុំនំបញ្ចុកមួយចាន និងទឹកមួយដបបានទេ?",
    "audio": "audio/c3.mp3"
   },
   {
@@ -217,7 +217,7 @@
     },
     {
      "q": "គេអញ្ជើញ៖ 'Would you like some tea?' — Yes, I do or Yes, please?",
-     "qen": "គេអញ្ជើញ តើឆ្លើយមួយណា?",
+     "qen": "គេអញ្ជើញ តើជ្រើសរើសមួយណា៖ Yes, I do ឬ Yes, please?",
      "qaudio": "audio/qg2.mp3",
      "a": "Yes, please! (or No, thank you.)",
      "aen": "Yes, please! (ឬ No, thank you។)",
@@ -251,7 +251,7 @@
      "audio": "audio/ac1.mp3"
     },
     {
-     "q": "How much is that?",
+     "q": "How much is this?",
      "qen": "តម្លៃប៉ុន្មាន?",
      "qaudio": "audio/aq2.mp3",
      "a": "It's two dollars fifty — or ten thousand riel.",
@@ -285,6 +285,15 @@
      "aen": "មាន! ពីរគីឡូ ដប់ពាន់រៀល។",
      "why": "any ប្រើពេលសួរថាមានឬអត់ · តម្លៃកញ្ចប់ត្រឡប់ពី U2 card 8។",
      "audio": "audio/ac5.mp3"
+    },
+    {
+     "q": "Cash or QR?",
+     "qen": "បាទ ចាស ឬ QR?",
+     "qaudio": "audio/aq6.mp3",
+     "a": "QR, please.",
+     "aen": "យក QR។",
+     "why": "ត្រឡប់វិញពិតពី U2 — នៅភ្នំពេញ ហាង និងផ្សារភាគច្រើនទទួល KHQR។",
+     "audio": "audio/ac6.mp3"
     }
    ]
   },
@@ -469,7 +478,7 @@
   {
    "title": "Daily Food · ម្ហូបប្រចាំថ្ងៃ",
    "ko": "Can I have a bowl of rice noodles and a bottle of water, please? I eat rice, fresh fish and salad. It's very delicious!",
-   "en": "សុំនំបញ្ចុកមួយថាស និងទឹកមួយដបបានទេ? ខ្ញុំញ៉ាំបាយ ត្រីស្រស់ និងសាឡាត់។ ឆ្ងាញ់ណាស់!"
+   "en": "សុំនំបញ្ចុកមួយចាន និងទឹកមួយដបបានទេ? ខ្ញុំញ៉ាំបាយ ត្រីស្រស់ និងសាឡាត់។ ឆ្ងាញ់ណាស់!"
   },
   {
    "title": "At the Market · នៅផ្សារ",
