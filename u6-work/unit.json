@@ -1,0 +1,485 @@
+{
+ "slug": "u6-work",
+ "title_ko": "Work Basics",
+ "title_en": "មូលដ្ឋានការងារ",
+ "subtitle": "Week 6 · office, bank & post + talking about the future",
+ "description": "ឯកតាទី ៦ សម្រាប់អ្នកនិយាយភាសាខ្មែរ៖ ការិយាល័យ កុំព្យូទ័រ ធនាគារ និងបញ្ញើ។ 8 picture cards + native audio, will vs going to, the Could-I/you politeness ladder, mass/count paper-information partition and 24 words.",
+ "sections": [
+  {
+   "id": "office",
+   "ko": "Office & Jobs",
+   "en": "ការិយាល័យ និងមុខរបរ",
+   "color": "#0052A4"
+  },
+  {
+   "id": "digital",
+   "ko": "Email & Work Chat",
+   "en": "កុំព្យូទ័រ និងសារការងារ",
+   "color": "#996CAC"
+  },
+  {
+   "id": "bank",
+   "ko": "At the Bank",
+   "en": "នៅធនាគារ",
+   "color": "#00A835"
+  },
+  {
+   "id": "post",
+   "ko": "Post & Tomorrow",
+   "en": "បញ្ញើ និងគម្រោងថ្ងៃស្អែក",
+   "color": "#EF7F1E"
+  }
+ ],
+ "spine": {
+  "title": "A day at work · មួយថ្ងៃនៅការិយាល័យ",
+  "note": "ដំណើរការងារ៖ សម្លឹងមុខរបរថ្មី (manager/engineer/salesperson) → បោះពុម្ពឯកសារ (Could you…? + some paper) → អ៊ីមែល និងទូរសព្ទត្រឡប់វិញ (will promise) → ការគ្រោងថ្ងៃស្អែក (going-to plan · Hi Sophea!) → បើកគណនីធនាគារ (Could I…? + sign + pen) → ប្ដូរប្រាក់ (exchange ≠ change) → ផ្ញើកញ្ចប់ទៅសៀមរាប (stamp/address/QR) → When will she receive it?"
+ },
+ "explain": {
+  "title": "The big picture · រូបភាពធំ",
+  "why": "ឯកតានេះនាំអនាគតចូល៖ will សម្រាប់សម្រេចចិត្តភ្លាមៗ និងការត្រឡប់មកវិញ · going to សម្រាប់ផែនការដែលបានសម្រេចរួចហើយ។ ជំនួយកិរិយា will + កិរិយាដើម គ្មានប្ដូរ (no to, no -s, no am) — នឹងខ្មែរ maps 1:1។ ជណ្ដើរសុភាពរាល់ការ៖ Can I/you…? → Could I/you…, please? (*I'd like នៅតែហាមឃាត់)។ ចំណែក mass/count៖ paper និង information គ្មាន a/an · document/email/account រាប់បាន។",
+  "tiles": [
+   {
+    "img": "img/x-will.svg",
+    "ko": "I'll go · She'll call · They'll send",
+    "en": "will + កិរិយាដើម គ្មានប្ដូរ — no to, no -s, no am · won't = negative",
+    "color": "#0052A4"
+   },
+   {
+    "img": "img/x-masscount.svg",
+    "ko": "some paper · a document",
+    "en": "ក្រដាស/ព័ត៌មាន = mass (គ្មាន *a paper!) · ឯកសារ = countable",
+    "color": "#00A835"
+   },
+   {
+    "img": "img/x-puff.svg",
+    "ko": "PEN · PA-per · PAR-cel · com-PU-ter",
+    "en": "/p/ ផ្លុំខ្យល់! · stamp = បបូរមាត់ស្ងប់ក្រោយ hiss — តែម ចប់ -m គ្មាន -p!",
+    "color": "#EF7F1E"
+   },
+   {
+    "img": "img/x-address.svg",
+    "ko": "Hi Sophea · Dear Ms. Sok",
+    "en": "សហការី = ឈ្មោះសុទ្ធ · ខាងក្រៅជាផ្លូវការ = តំណែង + នាមត្រកូល — មិនមែន *Dear Mr. Ratha",
+    "color": "#996CAC"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "sec": "office",
+   "img": "img/c1-office.svg",
+   "flat": true,
+   "alt": "A desk with a computer beside three flat role badges",
+   "hook": "New roles · an engineer",
+   "ko": "My manager is an engineer, and my coworker is a salesperson. There is a computer on my desk.",
+   "en": "ប្រធានរបស់ខ្ញុំជាវិស្វករ ហើយសហការីរបស់ខ្ញុំជាអ្នកលក់។ មានកុំព្យូទ័រមួយនៅលើតុធ្វើការរបស់ខ្ញុំ។",
+   "audio": "audio/c1.mp3"
+  },
+  {
+   "sec": "office",
+   "img": "img/c2-print.svg",
+   "flat": true,
+   "alt": "A printer beside a document and a small stack of paper",
+   "hook": "Could you…?",
+   "ko": "Could you print this document, please? — Sure! There's some paper next to the printer. I'll print it now.",
+   "en": "សក់ អ្នកបោះពុម្ពឯកសារនេះបានទេ? — បាន! មានក្រដាសបន្តិចនៅជិតម៉ាស៊ីនបោះពុម្ព។ ខ្ញុំនឹងបោះពុម្ពឥឡូវនេះ។",
+   "audio": "audio/c2.mp3"
+  },
+  {
+   "sec": "digital",
+   "img": "img/c3-email.svg",
+   "flat": true,
+   "alt": "An envelope beside a phone chat bubble and a clock showing two o'clock",
+   "hook": "In a meeting",
+   "ko": "Our manager is in a meeting right now. I'll send you some information by email, and she will call you back at two.",
+   "en": "ប្រធានរបស់យើងកំពុងចូលរួមការប្រជុំឥឡូវនេះ។ ខ្ញុំនឹងផ្ញើព័ត៌មានបន្តិចជូនអ្នកតាមអ៊ីមែល ហើយនាងនឹងហៅទូរសព្ទត្រឡប់មកវិញនៅម៉ោងពីរ។",
+   "audio": "audio/c3.mp3"
+  },
+  {
+   "sec": "digital",
+   "img": "img/c4-chat.svg",
+   "flat": true,
+   "alt": "A chat bubble greeting beside a calendar marked tomorrow and a check mark",
+   "hook": "Hi Sophea!",
+   "ko": "Hi Sophea! I checked the document yesterday. We're going to have a meeting tomorrow morning — I'll send the email today!",
+   "en": "សួស្ដី សុភី! ខ្ញុំបានពិនិត្យឯកសារនោះម្សិលមិញ។ យើងនឹងមានការប្រជុំនៅព្រឹកថ្ងៃស្អែក — ខ្ញុំនឹងផ្ញើអ៊ីមែលថ្ងៃនេះ!",
+   "audio": "audio/c4.mp3"
+  },
+  {
+   "sec": "bank",
+   "img": "img/c5-bank.svg",
+   "flat": true,
+   "alt": "A bank building beside a passport and a pen signing a form",
+   "hook": "Open an account",
+   "ko": "Good morning! Could I open a bank account, please — in dollars and riel? — Yes! Could I see your passport, and could you sign here with this pen?",
+   "en": "ជម្រាបសួរ! សុំបើកគណនីធនាគារបានទេ? — ជាដុល្លារ និងរៀល? — បាន! សុំមើលលិខិតឆ្លងដែនរបស់អ្នក ហើយសូមចុះហត្ថលេខានៅទីនេះជាមួយប៊ិចនេះ។",
+   "audio": "audio/c5.mp3"
+  },
+  {
+   "sec": "bank",
+   "img": "img/c6-exchange.svg",
+   "flat": true,
+   "alt": "A dollar bill and a riel note facing each other beside a QR code",
+   "hook": "Exchange ≠ change",
+   "ko": "Could I exchange fifty dollars to riel, please? — Of course! That's two hundred thousand riel.",
+   "en": "សុំប្ដូរប្រាក់ប៉ាសិនដុល្លារទៅរៀលបានទេ? — ពិតជាបាន! នោះជារៀលពីរសែន។",
+   "audio": "audio/c6.mp3"
+  },
+  {
+   "sec": "post",
+   "img": "img/c7-parcel.svg",
+   "flat": true,
+   "alt": "A parcel box beside a stamp, address lines and a small scale",
+   "hook": "Send a parcel",
+   "ko": "I'm going to send this parcel to Siem Reap. Could you stamp the document and write your address and phone number here? — Two kilos: ten thousand riel by QR!",
+   "en": "ខ្ញុំនឹងផ្ញើកញ្ចប់នេះទៅសៀមរាប។ សក់ អ្នកត្រាឯកសារនេះ និងសរសេរអាសយដ្ឋាន និងលេខទូរសព្ទរបស់អ្នកនៅទីនេះបានទេ? — ពីរគីឡូ៖ ដប់ពាន់រៀល បង់ QR!",
+   "audio": "audio/c7.mp3"
+  },
+  {
+   "sec": "post",
+   "img": "img/c8-whenq.svg",
+   "flat": true,
+   "alt": "A question bubble beside a delivery van and a calendar marked tomorrow",
+   "hook": "When will she…?",
+   "ko": "When will she receive the parcel? — She will receive it tomorrow! Don't worry — it won't arrive late.",
+   "en": "តើនាងនឹងទទួលកញ្ចប់នៅពេលណា? — នាងនឹងទទួលវាថ្ងៃស្អែក! សុំខ្វល់ទេ — វានឹងមិនមកដល់យឺតទេ។",
+   "audio": "audio/c8.mp3"
+  }
+ ],
+ "qa": [
+  {
+   "title": "Traps · Khmer habits",
+   "small": "អានមុនគេ",
+   "kind": "trap",
+   "note": "ប្រយោគ ៥ ដែលជនជាតិខ្មែរច្រើននិយាយខុសពេលនិយាយការងារ នៅធនាគារ និងនៅបញ្ញើ។",
+   "items": [
+    {
+     "q": "Is 'I send it tomorrow' correct?",
+     "qen": "«I send it tomorrow» ត្រូវទេ?",
+     "qaudio": "audio/qt1.mp3",
+     "a": "No — mark the future! I'll send it tomorrow. Khmer drops នឹង; English must not.",
+     "aen": "មិនត្រូវទេ — ត្រូវសញ្ញាអនាគត! I'll send it tomorrow។ ខ្មែរលុប «នឹង» ចោល តែអង់គ្លេសអត់បានទេ។",
+     "why": "កំហុសអនាគត #1 របស់ Khmer L1 (B&M ex.24–27)៖ នឹង ច្រើនតែលុបចោលពេលមានពាក្យបញ្ជាក់ពេលវេលា។",
+     "audio": "audio/at1.mp3"
+    },
+    {
+     "q": "'Could you give me an information?' — correct?",
+     "qen": "«an information» ត្រូវទេ?",
+     "qaudio": "audio/qt2.mp3",
+     "a": "No — information is UNCOUNTABLE: some information. Paper too: some paper, a piece of paper. But a document IS countable!",
+     "aen": "មិនត្រូវទេ។ information គ្មាន a/an៖ some information។ ក្រដាសផងដែរ៖ some paper, a piece of paper។ តែ document រាប់បាន!",
+     "why": "ក្រដាស/ព័ត៌មាន = mass nouns ទាំងខ្មែរ និងអង់គ្លេស។ *a paper មានន័យថា «សារព័ត៌មាន»!",
+     "audio": "audio/at2.mp3"
+    },
+    {
+     "q": "Is 'Dear Mr. Sophea' correct for a coworker?",
+     "qen": "«Dear Mr. Sophea» សម្រាប់សហការី ត្រូវទេ?",
+     "qaudio": "audio/qt3.mp3",
+     "a": "No — peer: Hi Sophea! Formal external: Dear Ms. Sok (title + FAMILY name).",
+     "aen": "មិនត្រូវទេ។ សហការី៖ Hi Sophea! ខាងក្រៅជាផ្លូវការ៖ Dear Ms. Sok (តំណែង + នាមត្រកូល)។",
+     "why": "B&M verbatim ✓៖ ខ្មែរបញ្ចូលតំណែង+ឈ្មោះ (លោក រដ្ឋា) — អង់គ្លេសត្រូវការ title + នាមត្រកូល សម្រាប់ខាងក្រៅ។",
+     "audio": "audio/at3.mp3"
+    },
+    {
+     "q": "Translate: មានកុំព្យូទ័រនៅលើតុ។",
+     "qen": "បកប្រែ៖ «មានកុំព្យូទ័រនៅលើតុ។»",
+     "qaudio": "audio/qt4.mp3",
+     "a": "There is a computer on my desk. Not *On the desk it has…",
+     "aen": "There is a computer on my desk។ មិនមែន *On the desk it has… ទេ។",
+     "why": "B&M ex.9 verbatim ✓៖ មាន → There is/are — កុំបកតាមលំដាប់ខ្មែរ។",
+     "audio": "audio/at4.mp3"
+    },
+    {
+     "q": "'She wills send the email' — correct?",
+     "qen": "«She wills send…» ត្រូវទេ?",
+     "qaudio": "audio/qt5.mp3",
+     "a": "No — will NEVER changes! She'll send. No -s, no to, no am.",
+     "aen": "មិនត្រូវទេ។ will គ្មានប្ដូរទេ! She'll send។ គ្មាន -s, គ្មាន to, គ្មាន am។",
+     "why": "-s លើសពី U4 + want-to contamination។ នឹងខ្មែរមិនប្ដូរតាមបុគ្គលទេ (B&M ex.22–23) — will ក៏ដូចគ្នា។",
+     "audio": "audio/at5.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Practice · លំហាត់",
+   "small": "ជ្រើសរើសចម្លើយ",
+   "kind": "gram",
+   "note": "ស្ដាប់ រួចជ្រើសរើសចម្លើយត្រូវក្នុងចិត្ត។",
+   "items": [
+    {
+     "q": "ជ្រើសរើស៖ I will to send ឬ I'll send?",
+     "qen": "ជ្រើសរើស៖ I will to send ឬ I'll send?",
+     "qaudio": "audio/qg1.mp3",
+     "a": "I'll send! will + bare verb — no to.",
+     "aen": "I'll send! will + កិរិយាដើម — គ្មាន to។",
+     "why": "នឹង+V ខ្មែរ maps 1:1 ទៅ will+bare-V គ្រប់បុគ្គល — សំណង់ U3 Modal+Subject+bare-V ដដែល។",
+     "audio": "audio/ag1.mp3"
+    },
+    {
+     "q": "'We're going to have a meeting tomorrow' — plan or promise?",
+     "qen": "«going to» នេះជាផែនការ ឬការសន្យា?",
+     "qaudio": "audio/qg2.mp3",
+     "a": "A PRIOR PLAN — already decided. Spontaneous offers use will: I'll print it now!",
+     "aen": "ផែនការដែលបានសម្រេចរួចហើយ។ ការស្នើភ្លាមៗ ប្រើ will៖ I'll print it now!",
+     "why": "ទិន្នន័យពេញវ័យ (Bardovi-Harlig)៖ will ចេញមុន និងគ្របដណ្ដប់ការនិយាយភ្លាមៗ; going to សម្រាប់ផែនការមុន — ពាក្យ -ing+to កំណត់ទម្រង់។",
+     "audio": "audio/ag2.mp3"
+    },
+    {
+     "q": "'I'll send it __ tomorrow' — on, at, or nothing?",
+     "qen": "ជ្រើសរើសពាក្យភ្ជាប់៖ on, at ឬគ្មាន?",
+     "qaudio": "audio/qg3.mp3",
+     "a": "Nothing! today · yesterday · tomorrow take NO on/at.",
+     "aen": "គ្មាន! today · yesterday · tomorrow គ្មាន on/at នាំមុខ។",
+     "why": "ពង្រីកច្បាប់ today របស់ U2 ✓ ទៅត្រីអតីត+អនាគត៖ ថ្ងៃនេះ/ម្សិលមិញ/ថ្ងៃស្អែក គ្មានពាក្យភ្ជាប់។",
+     "audio": "audio/ag3.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Real questions · សំណួរពិត",
+   "small": "គេនឹងសួរអ្នកបែបនេះ",
+   "kind": "qa",
+   "note": "សំណួរពិតនៅការិយាល័យ ធនាគារ និងបញ្ញើ។ មានលំហាត់ត្រឡប់វិញពី L0/U1/U2/U4/U5។",
+   "items": [
+    {
+     "q": "What do you do at work?",
+     "qen": "តើអ្នកធ្វើការងារអ្វី?",
+     "qaudio": "audio/aq1.mp3",
+     "a": "I'm an office worker. My manager is an engineer!",
+     "aen": "ខ្ញុំជាបុគ្គលិកការិយាល័យ។ ប្រធានរបស់ខ្ញុំជាវិស្វករ!",
+     "why": "U1 spiral (What do you do?) + មុខរបរថ្មី manager/engineer — an engineer (vowel onset)។",
+     "audio": "audio/ac1.mp3"
+    },
+    {
+     "q": "Did you check the document yesterday?",
+     "qen": "តើអ្នកបានពិនិត្យឯកសារម្សិលមិញទេ?",
+     "qaudio": "audio/aq2.mp3",
+     "a": "Yes, I did! I checked it at noon.",
+     "aen": "បាទ/ចាស! ខ្ញុំបានពិនិត្យវាពេលថ្ងៃត្រង់។",
+     "why": "J+7 U5 (past) + chunk at noon ពី U4។",
+     "audio": "audio/ac2.mp3"
+    },
+    {
+     "q": "What are you going to do tomorrow?",
+     "qen": "តើអ្នកនឹងធ្វើអ្វីថ្ងៃស្អែក?",
+     "qaudio": "audio/aq3.mp3",
+     "a": "I'm going to send the parcel. And I'll call you back!",
+     "aen": "ខ្ញុំនឹងផ្ញើកញ្ចប់។ ហើយខ្ញុំនឹងហៅទូរសព្ទត្រឡប់មកវិញ!",
+     "why": "ផែនការមុន (going to) + សន្យាភ្លាមៗ (will) ក្នុងចម្លើយតែមួយ; Ø-prep tomorrow។",
+     "audio": "audio/ac3.mp3"
+    },
+    {
+     "q": "Dollars or riel?",
+     "qen": "ដុល្លារ ឬរៀល?",
+     "qaudio": "audio/aq4.mp3",
+     "a": "Dollars, please! Could I exchange fifty dollars to riel?",
+     "aen": "ដុល្លារសក់! សុំប្ដូរប៉ាសិនដុល្លារទៅរៀលបានទេ?",
+     "why": "U2 dual currency + exchange ≠ change (លុយអាប់) — Could-I លើការិយាល័យ។",
+     "audio": "audio/ac4.mp3"
+    },
+    {
+     "q": "When will she receive the parcel?",
+     "qen": "តើនាងនឹងទទួលកញ្ចប់នៅពេលណា?",
+     "qaudio": "audio/aq5.mp3",
+     "a": "She will receive it tomorrow!",
+     "aen": "នាងនឹងទទួលវាថ្ងៃស្អែក!",
+     "why": "When-will inversion + re-CEIVE /v/ buzz — ចម្លើយពី Card 8 (capstone close)។",
+     "audio": "audio/ac5.mp3"
+    }
+   ]
+  },
+  {
+   "title": "When stuck · ពេលនិយាយមិនចេះរីង",
+   "small": "ប្រយោគសង្គ្រោះ",
+   "kind": "surv",
+   "note": "និយាយប្រយោគទាំងនេះនៅពេលអ្នកត្រូវការជំនួយ។",
+   "items": [
+    {
+     "ko": "Could you spell your email address, please?",
+     "en": "សុំប្រកបអក្សរអាសយដ្ឋានអ៊ីមែលរបស់អ្នក?",
+     "audio": "audio/s1.mp3"
+    },
+    {
+     "ko": "Sorry, she's in a meeting — can I take your phone number?",
+     "en": "សុំទោស នាងកំពុងចូលរួមការប្រជុំ — ខ្ញុំយកលេខទូរសព្ទអ្នកបានទេ?",
+     "audio": "audio/s2.mp3"
+    },
+    {
+     "ko": "Is that change or currency exchange?",
+     "en": "នោះជាលុយអាប់ ឬប្ដូរប្រាក់?",
+     "audio": "audio/s3.mp3"
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "title": "Office & Jobs · ការិយាល័យ និងមុខរបរ",
+   "color": "#0052A4",
+   "items": [
+    {
+     "ko": "manager",
+     "en": "n. អ្នកគ្រប់គ្រង / ប្រធាន · a manager · my manager — ជំនួស បង/មេ ក្នុងការនិយាយការិយាល័យជាអង់គ្លេស",
+     "audio": "audio/v01.mp3"
+    },
+    {
+     "ko": "engineer",
+     "en": "n. វិស្វករ · an engineer (en-gi-NEER) — vowel-onset an job drill (U1 Trap 4 / U4 spiral)",
+     "audio": "audio/v02.mp3"
+    },
+    {
+     "ko": "salesperson",
+     "en": "n. អ្នកលក់ · a salesperson at a shop — gender-neutral; spirals U4 shop",
+     "audio": "audio/v03.mp3"
+    },
+    {
+     "ko": "desk",
+     "en": "n. តុធ្វើការ (≠ dining តុ) · on my desk — anchors the There-is fix; /sk/ coda",
+     "audio": "audio/v04.mp3"
+    },
+    {
+     "ko": "meeting",
+     "en": "n. ការប្រជុំ / កិច្ចប្រជុំ · in a meeting — blocks copula drop *He meeting",
+     "audio": "audio/v05.mp3"
+    },
+    {
+     "ko": "document",
+     "en": "n. ឯកសារ (countable: a document/documents) · print this document — COUNTABLE foil vs uncountable paper/information",
+     "audio": "audio/v06.mp3"
+    },
+    {
+     "ko": "information",
+     "en": "n. ព័ត៌មាន (uncountable — no *an, no -s!) · some information — #1 mass-noun guardrail; spirals U3 some",
+     "audio": "audio/v07.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Computers & Stationery · កុំព្យូទ័រ និងសារលេខា",
+   "color": "#996CAC",
+   "items": [
+    {
+     "ko": "computer",
+     "en": "n. កុំព្យូទ័រ · on the computer (com-PU-ter) — middle-syllable stress + [pʰ] puff + final rhotic",
+     "audio": "audio/v08.mp3"
+    },
+    {
+     "ko": "email",
+     "en": "n. អ៊ីមែល · send an email · by email (EE-mayl) — compound trochee + dark /l/; Ø-article by email",
+     "audio": "audio/v09.mp3"
+    },
+    {
+     "ko": "call",
+     "en": "v./n. ហៅទូរសព្ទ / ការហៅទូរសព្ទ · I'll call you back — #1 will promise chunk; dark /l/ coda",
+     "audio": "audio/v10.mp3"
+    },
+    {
+     "ko": "pen",
+     "en": "n. ប៊ិច / ប៉ាកកា · Could I borrow a pen, please? — aspirated [pʰen] (pen ≠ *ben)",
+     "audio": "audio/v11.mp3"
+    },
+    {
+     "ko": "paper",
+     "en": "n. ក្រដាស (mass — no *a paper!) · some paper · a piece of paper — mass guardrail; PA-per puff",
+     "audio": "audio/v12.mp3"
+    },
+    {
+     "ko": "printer",
+     "en": "n. ម៉ាស៊ីនបោះពុម្ព (spoken: ម៉ាស៊ីនព្រីន) · next to the printer — /pr-/ cluster without PP /r/-drop + PRIN-ter",
+     "audio": "audio/v13.mp3"
+    }
+   ]
+  },
+  {
+   "title": "At the Bank · នៅធនាគារ",
+   "color": "#00A835",
+   "items": [
+    {
+     "ko": "bank",
+     "en": "n. ធនាគារ · at the bank · a bank account — recycles U4 context; /ŋk/ coda",
+     "audio": "audio/v14.mp3"
+    },
+    {
+     "ko": "account",
+     "en": "n. គណនី · open an account (uh-COUNT) — 2nd-syllable stress + /nt/ coda + an article",
+     "audio": "audio/v15.mp3"
+    },
+    {
+     "ko": "open",
+     "en": "v./adj. បើក · Could I open an account, please? — active counter verb; elevates U2 «open today» seed",
+     "audio": "audio/v16.mp3"
+    },
+    {
+     "ko": "exchange",
+     "en": "v./n. ប្ដូរប្រាក់ · exchange dollars to riel — contrasts U2 live change = លុយអាប់",
+     "audio": "audio/v17.mp3"
+    },
+    {
+     "ko": "sign",
+     "en": "v. ចុះហត្ថលេខា · Could you sign here, please? — silent g /saɪn/ (L0 Trap 1 spiral) + Could-you frame",
+     "audio": "audio/v18.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Post & Future · បញ្ញើ និងអនាគត",
+   "color": "#EF7F1E",
+   "items": [
+    {
+     "ko": "parcel",
+     "en": "n. កញ្ចប់បញ្ញើ / កញ្ចប់ · send a parcel to Siem Reap — PAR-cel puff; links កញ្ចប់↔U3 ខ្ចប់",
+     "audio": "audio/v19.mp3"
+    },
+    {
+     "ko": "stamp",
+     "en": "n./v. តែម (post) / ត្រា (company chop) · a stamp · stamp the document — unaspirated st- + -mp retention; តែម < Fr timbre ចប់ -m គ្មាន -p!",
+     "audio": "audio/v20.mp3"
+    },
+    {
+     "ko": "address",
+     "en": "n. អាសយដ្ឋាន · your address · email address — an address; bridges L0 email + parcel delivery",
+     "audio": "audio/v21.mp3"
+    },
+    {
+     "ko": "send",
+     "en": "v. ផ្ញើ (past sent) · I'll send an email · send a parcel — office-digital ↔ post-physical bridge; /nd/ coda",
+     "audio": "audio/v22.mp3"
+    },
+    {
+     "ko": "receive",
+     "en": "v. ទទួល · She will receive it tomorrow — /v/ buzz coda (L0/U2/U4/U5 spiral); iambic re-CEIVE",
+     "audio": "audio/v23.mp3"
+    },
+    {
+     "ko": "tomorrow",
+     "en": "adv./n. ថ្ងៃស្អែក (គ្មាន *on/at!) · We're going to meet tomorrow — #1 future anchor; completes today/yesterday/tomorrow Ø-prep triad",
+     "audio": "audio/v24.mp3"
+    }
+   ]
+  }
+ ],
+ "full_title": "A day at work · មួយថ្ងៃនៅការិយាល័យ",
+ "published": "2026-12-24",
+ "full": [
+  {
+   "title": "Office & Jobs · ការិយាល័យ និងមុខរបរ",
+   "ko": "My manager is an engineer, and my coworker is a salesperson. There is a computer on my desk. Could you print this document, please? — Sure! There's some paper next to the printer. I'll print it now.",
+   "en": "ប្រធានរបស់ខ្ញុំជាវិស្វករ ហើយសហការីរបស់ខ្ញុំជាអ្នកលក់។ មានកុំព្យូទ័រមួយនៅលើតុធ្វើការរបស់ខ្ញុំ។ សក់ អ្នកបោះពុម្ពឯកសារនេះបានទេ? — បាន! មានក្រដាសបន្តិចនៅជិតម៉ាស៊ីនបោះពុម្ព។ ខ្ញុំនឹងបោះពុម្ពឥឡូវនេះ។"
+  },
+  {
+   "title": "Email & Work Chat · កុំព្យូទ័រ និងសារការងារ",
+   "ko": "Our manager is in a meeting right now. I'll send you some information by email, and she will call you back at two. Hi Sophea! I checked the document yesterday. We're going to have a meeting tomorrow morning — I'll send the email today!",
+   "en": "ប្រធានរបស់យើងកំពុងចូលរួមការប្រជុំឥឡូវនេះ។ ខ្ញុំនឹងផ្ញើព័ត៌មានបន្តិចជូនអ្នកតាមអ៊ីមែល ហើយនាងនឹងហៅទូរសព្ទត្រឡប់មកវិញនៅម៉ោងពីរ។ សួស្ដី សុភី! ខ្ញុំបានពិនិត្យឯកសារនោះម្សិលមិញ។ យើងនឹងមានការប្រជុំនៅព្រឹកថ្ងៃស្អែក — ខ្ញុំនឹងផ្ញើអ៊ីមែលថ្ងៃនេះ!"
+  },
+  {
+   "title": "At the Bank · នៅធនាគារ",
+   "ko": "Good morning! Could I open a bank account, please — in dollars and riel? — Yes! Could I see your passport, and could you sign here with this pen? Could I exchange fifty dollars to riel, please? — Of course! That's two hundred thousand riel.",
+   "en": "ជម្រាបសួរ! សុំបើកគណនីធនាគារបានទេ? — ជាដុល្លារ និងរៀល? — បាន! សុំមើលលិខិតឆ្លងដែនរបស់អ្នក ហើយសូមចុះហត្ថលេខានៅទីនេះជាមួយប៊ិចនេះ។ សុំប្ដូរប្រាក់ប៉ាសិនដុល្លារទៅរៀលបានទេ? — ពិតជាបាន! នោះជារៀលពីរសែន។"
+  },
+  {
+   "title": "Post & Tomorrow · បញ្ញើ និងគម្រោងថ្ងៃស្អែក",
+   "ko": "I'm going to send this parcel to Siem Reap. Could you stamp the document and write your address and phone number here? — Two kilos: ten thousand riel by QR! When will she receive the parcel? — She will receive it tomorrow! Don't worry — it won't arrive late.",
+   "en": "ខ្ញុំនឹងផ្ញើកញ្ចប់នេះទៅសៀមរាប។ សក់ អ្នកត្រាឯកសារនេះ និងសរសេរអាសយដ្ឋាន និងលេខទូរសព្ទរបស់អ្នកនៅទីនេះបានទេ? — ពីរគីឡូ៖ ដប់ពាន់រៀល បង់ QR! តើនាងនឹងទទួលកញ្ចប់នៅពេលណា? — នាងនឹងទទួលវាថ្ងៃស្អែក! សុំខ្វល់ទេ — វានឹងមិនមកដល់យឺតទេ។"
+  }
+ ]
+}
