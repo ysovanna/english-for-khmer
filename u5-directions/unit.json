@@ -92,7 +92,7 @@
    "alt": "A tuk-tuk beside a phone showing a QR payment",
    "hook": "Take me to…",
    "ko": "Can you take me to BKK1, please? — Ten thousand riel by QR! It takes thirty minutes by tuk-tuk.",
-   "en": "សក់ អ្នកយកខ្ញុំទៅ BKK1 បានទេ? — ដប់ពាន់រៀល បង់ QR! វាចំណាយពេលសាមសិបនាទីតាមរថយន្តតុកតុក។",
+   "en": "អ្នកយកខ្ញុំទៅ BKK1 បានទេ? — ដប់ពាន់រៀល បង់ QR! វាចំណាយពេលសាមសិបនាទីតាមរថយន្តតុកតុក។",
    "audio": "audio/c3.mp3"
   },
   {
@@ -416,7 +416,7 @@
     },
     {
      "ko": "passport",
-     "en": "n. លិខិតឆ្លងដែន (សក់: ប៉ាស្ព័រ) · Here is my passport — PASS-port",
+     "en": "n. លិខិតឆ្លងដែន (spoken: ប៉ាស្ព័រ) · Here is my passport — PASS-port",
      "audio": "audio/v18.mp3"
     },
     {
@@ -469,7 +469,7 @@
   {
    "title": "Getting Around Town · ការធ្វើដំណើរក្នុងក្រុង",
    "ko": "Can you take me to BKK1, please? — Ten thousand riel by QR! It takes thirty minutes by tuk-tuk. Can I have a bus ticket to Siem Reap, please? — Do you go by bus or by motorbike? — By bus! Sometimes I walk to the station.",
-   "en": "សក់ អ្នកយកខ្ញុំទៅ BKK1 បានទេ? — ដប់ពាន់រៀល បង់ QR! វាចំណាយពេលសាមសិបនាទីតាមរថយន្តតុកតុក។ សុំសំបុត្រឡានក្រុងទៅសៀមរាបបានទេ? — អ្នកទៅដោយឡានក្រុង ឬដោយម៉ូតូ? — ដោយឡានក្រុង! ពេលខ្លះខ្ញុំដើរទៅស្ថានីយ៍។"
+   "en": "អ្នកយកខ្ញុំទៅ BKK1 បានទេ? — ដប់ពាន់រៀល បង់ QR! វាចំណាយពេលសាមសិបនាទីតាមរថយន្តតុកតុក។ សុំសំបុត្រឡានក្រុងទៅសៀមរាបបានទេ? — អ្នកទៅដោយឡានក្រុង ឬដោយម៉ូតូ? — ដោយឡានក្រុង! ពេលខ្លះខ្ញុំដើរទៅស្ថានីយ៍។"
   },
   {
    "title": "Airport & Hotel · ព្រលានយន្តហោះ និងសណ្ឋាគារ",
