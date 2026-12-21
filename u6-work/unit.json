@@ -36,7 +36,7 @@
  },
  "explain": {
   "title": "The big picture · រូបភាពធំ",
-  "why": "ឯកតានេះនាំអនាគតចូល៖ will សម្រាប់សម្រេចចិត្តភ្លាមៗ និងការត្រឡប់មកវិញ · going to សម្រាប់ផែនការដែលបានសម្រេចរួចហើយ។ ជំនួយកិរិយា will + កិរិយាដើម គ្មានប្ដូរ (no to, no -s, no am) — នឹងខ្មែរ maps 1:1។ ជណ្ដើរសុភាពរាល់ការ៖ Can I/you…? → Could I/you…, please? (*I'd like នៅតែហាមឃាត់)។ ចំណែក mass/count៖ paper និង information គ្មាន a/an · document/email/account រាប់បាន។",
+  "why": "ឯកតានេះនាំអនាគតចូល៖ will សម្រាប់សម្រេចចិត្តភ្លាមៗ និងការត្រឡប់មកវិញ · going to សម្រាប់ផែនការដែលបានសម្រេចរួចហើយ។ ជំនួយកិរិយា will + កិរិយាដើម គ្មានប្ដូរ (no to, no -s, no am) — នឹងខ្មែរ maps 1:1។ ជណ្ដើរសុភាពរាល់ការ៖ Can I/you…? → Could I/you…, please?។ ចំណែក mass/count៖ paper និង information គ្មាន a/an · document/email/account រាប់បាន។",
   "tiles": [
    {
     "img": "img/x-will.svg",
@@ -82,7 +82,7 @@
    "alt": "A printer beside a document and a small stack of paper",
    "hook": "Could you…?",
    "ko": "Could you print this document, please? — Sure! There's some paper next to the printer. I'll print it now.",
-   "en": "សក់ អ្នកបោះពុម្ពឯកសារនេះបានទេ? — បាន! មានក្រដាសបន្តិចនៅជិតម៉ាស៊ីនបោះពុម្ព។ ខ្ញុំនឹងបោះពុម្ពឥឡូវនេះ។",
+   "en": "អ្នកបោះពុម្ពឯកសារនេះបានទេ? — បាន! មានក្រដាសបន្តិចនៅជិតម៉ាស៊ីនបោះពុម្ព។ ខ្ញុំនឹងបោះពុម្ពឥឡូវនេះ។",
    "audio": "audio/c2.mp3"
   },
   {
@@ -122,7 +122,7 @@
    "alt": "A dollar bill and a riel note facing each other beside a QR code",
    "hook": "Exchange ≠ change",
    "ko": "Could I exchange fifty dollars to riel, please? — Of course! That's two hundred thousand riel.",
-   "en": "សុំប្ដូរប្រាក់ប៉ាសិនដុល្លារទៅរៀលបានទេ? — ពិតជាបាន! នោះជារៀលពីរសែន។",
+   "en": "សុំប្ដូរប្រាក់ហាសិបដុល្លារទៅរៀលបានទេ? — ពិតជាបាន! នោះជាពីរសែនរៀល។",
    "audio": "audio/c6.mp3"
   },
   {
@@ -132,7 +132,7 @@
    "alt": "A parcel box beside a stamp, address lines and a small scale",
    "hook": "Send a parcel",
    "ko": "I'm going to send this parcel to Siem Reap. Could you stamp the document and write your address and phone number here? — Two kilos: ten thousand riel by QR!",
-   "en": "ខ្ញុំនឹងផ្ញើកញ្ចប់នេះទៅសៀមរាប។ សក់ អ្នកត្រាឯកសារនេះ និងសរសេរអាសយដ្ឋាន និងលេខទូរសព្ទរបស់អ្នកនៅទីនេះបានទេ? — ពីរគីឡូ៖ ដប់ពាន់រៀល បង់ QR!",
+   "en": "ខ្ញុំនឹងផ្ញើកញ្ចប់នេះទៅសៀមរាប។ អ្នកត្រាឯកសារនេះ និងសរសេរអាសយដ្ឋាន និងលេខទូរសព្ទរបស់អ្នកនៅទីនេះបានទេ? — ពីរគីឡូ៖ ដប់ពាន់រៀល បង់ QR!",
    "audio": "audio/c7.mp3"
   },
   {
@@ -142,7 +142,7 @@
    "alt": "A question bubble beside a delivery van and a calendar marked tomorrow",
    "hook": "When will she…?",
    "ko": "When will she receive the parcel? — She will receive it tomorrow! Don't worry — it won't arrive late.",
-   "en": "តើនាងនឹងទទួលកញ្ចប់នៅពេលណា? — នាងនឹងទទួលវាថ្ងៃស្អែក! សុំខ្វល់ទេ — វានឹងមិនមកដល់យឺតទេ។",
+   "en": "តើនាងនឹងទទួលកញ្ចប់នៅពេលណា? — នាងនឹងទទួលវាថ្ងៃស្អែក! កុំខ្វល់ទេ — វានឹងមិនមកដល់យឺតទេ។",
    "audio": "audio/c8.mp3"
   }
  ],
@@ -181,10 +181,10 @@
      "audio": "audio/at3.mp3"
     },
     {
-     "q": "Translate: មានកុំព្យូទ័រនៅលើតុ។",
-     "qen": "បកប្រែ៖ «មានកុំព្យូទ័រនៅលើតុ។»",
+     "q": "'On the desk it has a computer.' — correct?",
+     "qen": "«On the desk it has a computer» ត្វែប?",
      "qaudio": "audio/qt4.mp3",
-     "a": "There is a computer on my desk. Not *On the desk it has…",
+     "a": "There is a computer on my desk. Not On the desk it has…",
      "aen": "There is a computer on my desk។ មិនមែន *On the desk it has… ទេ។",
      "why": "B&M ex.9 verbatim ✓៖ មាន → There is/are — កុំបកតាមលំដាប់ខ្មែរ។",
      "audio": "audio/at4.mp3"
@@ -247,7 +247,7 @@
      "qaudio": "audio/aq1.mp3",
      "a": "I'm an office worker. My manager is an engineer!",
      "aen": "ខ្ញុំជាបុគ្គលិកការិយាល័យ។ ប្រធានរបស់ខ្ញុំជាវិស្វករ!",
-     "why": "U1 spiral (What do you do?) + មុខរបរថ្មី manager/engineer — an engineer (vowel onset)។",
+     "why": "U1 spiral (What do you do?) + មុខរបរថ្មី manager/engineer — an engineer (vowel onset)។ Card 3: manager in a meeting = busy (U4 spiral: រវល់)។",
      "audio": "audio/ac1.mp3"
     },
     {
@@ -273,7 +273,7 @@
      "qen": "ដុល្លារ ឬរៀល?",
      "qaudio": "audio/aq4.mp3",
      "a": "Dollars, please! Could I exchange fifty dollars to riel?",
-     "aen": "ដុល្លារសក់! សុំប្ដូរប៉ាសិនដុល្លារទៅរៀលបានទេ?",
+     "aen": "ដុល្លារ! សុំប្ដូរប្រាក់ហាសិបដុល្លារទៅរៀលបានទេ?",
      "why": "U2 dual currency + exchange ≠ change (លុយអាប់) — Could-I លើការិយាល័យ។",
      "audio": "audio/ac4.mp3"
     },
@@ -464,7 +464,7 @@
   {
    "title": "Office & Jobs · ការិយាល័យ និងមុខរបរ",
    "ko": "My manager is an engineer, and my coworker is a salesperson. There is a computer on my desk. Could you print this document, please? — Sure! There's some paper next to the printer. I'll print it now.",
-   "en": "ប្រធានរបស់ខ្ញុំជាវិស្វករ ហើយសហការីរបស់ខ្ញុំជាអ្នកលក់។ មានកុំព្យូទ័រមួយនៅលើតុធ្វើការរបស់ខ្ញុំ។ សក់ អ្នកបោះពុម្ពឯកសារនេះបានទេ? — បាន! មានក្រដាសបន្តិចនៅជិតម៉ាស៊ីនបោះពុម្ព។ ខ្ញុំនឹងបោះពុម្ពឥឡូវនេះ។"
+   "en": "ប្រធានរបស់ខ្ញុំជាវិស្វករ ហើយសហការីរបស់ខ្ញុំជាអ្នកលក់។ មានកុំព្យូទ័រមួយនៅលើតុធ្វើការរបស់ខ្ញុំ។ អ្នកបោះពុម្ពឯកសារនេះបានទេ? — បាន! មានក្រដាសបន្តិចនៅជិតម៉ាស៊ីនបោះពុម្ព។ ខ្ញុំនឹងបោះពុម្ពឥឡូវនេះ។"
   },
   {
    "title": "Email & Work Chat · កុំព្យូទ័រ និងសារការងារ",
@@ -474,12 +474,12 @@
   {
    "title": "At the Bank · នៅធនាគារ",
    "ko": "Good morning! Could I open a bank account, please — in dollars and riel? — Yes! Could I see your passport, and could you sign here with this pen? Could I exchange fifty dollars to riel, please? — Of course! That's two hundred thousand riel.",
-   "en": "ជម្រាបសួរ! សុំបើកគណនីធនាគារបានទេ? — ជាដុល្លារ និងរៀល? — បាន! សុំមើលលិខិតឆ្លងដែនរបស់អ្នក ហើយសូមចុះហត្ថលេខានៅទីនេះជាមួយប៊ិចនេះ។ សុំប្ដូរប្រាក់ប៉ាសិនដុល្លារទៅរៀលបានទេ? — ពិតជាបាន! នោះជារៀលពីរសែន។"
+   "en": "ជម្រាបសួរ! សុំបើកគណនីធនាគារបានទេ? — ជាដុល្លារ និងរៀល? — បាន! សុំមើលលិខិតឆ្លងដែនរបស់អ្នក ហើយសូមចុះហត្ថលេខានៅទីនេះជាមួយប៊ិចនេះ។ សុំប្ដូរប្រាក់ហាសិបដុល្លារទៅរៀលបានទេ? — ពិតជាបាន! នោះជាពីរសែនរៀល។"
   },
   {
    "title": "Post & Tomorrow · បញ្ញើ និងគម្រោងថ្ងៃស្អែក",
    "ko": "I'm going to send this parcel to Siem Reap. Could you stamp the document and write your address and phone number here? — Two kilos: ten thousand riel by QR! When will she receive the parcel? — She will receive it tomorrow! Don't worry — it won't arrive late.",
-   "en": "ខ្ញុំនឹងផ្ញើកញ្ចប់នេះទៅសៀមរាប។ សក់ អ្នកត្រាឯកសារនេះ និងសរសេរអាសយដ្ឋាន និងលេខទូរសព្ទរបស់អ្នកនៅទីនេះបានទេ? — ពីរគីឡូ៖ ដប់ពាន់រៀល បង់ QR! តើនាងនឹងទទួលកញ្ចប់នៅពេលណា? — នាងនឹងទទួលវាថ្ងៃស្អែក! សុំខ្វល់ទេ — វានឹងមិនមកដល់យឺតទេ។"
+   "en": "ខ្ញុំនឹងផ្ញើកញ្ចប់នេះទៅសៀមរាប។ អ្នកត្រាឯកសារនេះ និងសរសេរអាសយដ្ឋាន និងលេខទូរសព្ទរបស់អ្នកនៅទីនេះបានទេ? — ពីរគីឡូ៖ ដប់ពាន់រៀល បង់ QR! តើនាងនឹងទទួលកញ្ចប់នៅពេលណា? — នាងនឹងទទួលវាថ្ងៃស្អែក! កុំខ្វល់ទេ — វានឹងមិនមកដល់យឺតទេ។"
   }
  ]
 }
