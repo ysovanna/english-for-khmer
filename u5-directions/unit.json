@@ -1,0 +1,485 @@
+{
+ "slug": "u5-directions",
+ "title_ko": "Directions & Transport",
+ "title_en": "ផ្លូវ និងការធ្វើដំណើរ",
+ "subtitle": "Week 5 · asking the way + telling a past trip",
+ "description": "ឯកតាទី ៥ សម្រាប់អ្នកនិយាយភាសាខ្មែរ៖ សួរផ្លូវ ជិះតុកតុក/Grab និងនិយាយពីដំណើរម្សិលមិញ។ 8 picture cards + native audio, the ជិះ split (take a… / by Ø… / ride), past -ed tap/buzz/clap kit, did STEALS the past and 24 words.",
+ "sections": [
+  {
+   "id": "street",
+   "ko": "Street & Directions",
+   "en": "ផ្លូវ និងទិសដៅ",
+   "color": "#0052A4"
+  },
+  {
+   "id": "ride",
+   "ko": "Getting Around Town",
+   "en": "ការធ្វើដំណើរក្នុងក្រុង",
+   "color": "#EF7F1E"
+  },
+  {
+   "id": "checkin",
+   "ko": "Airport & Hotel",
+   "en": "ព្រលានយន្តហោះ និងសណ្ឋាគារ",
+   "color": "#00A835"
+  },
+  {
+   "id": "trip",
+   "ko": "Yesterday's Trip",
+   "en": "ដំណើរកម្សាន្តម្សិលមិញ",
+   "color": "#996CAC"
+  }
+ ],
+ "spine": {
+  "title": "A trip out of town · ដំណើរក្រៅខេត្ត",
+  "note": "ដំណើរមួយ៖ សួរទីតាំងសណ្ឋាគារ → សួរផ្លូវទៅមន្ទីរពេទ្យ → ជិះតុកតុកទៅ BKK1 → ទិញសំបុត្រឡានក្រុងទៅសៀមរាប → check-in ព្រលានយន្តហោះ និងសណ្ឋាគារ → និយាយពីម្សិលមិញ (went/took/bought) → -ed បីសំឡេង (/t/ /d/ /ɪd/) → សំណួរ Did…?"
+ },
+ "explain": {
+  "title": "The big picture · រូបភាពធំ",
+  "why": "ឯកតានេះមានពីរផ្នែក៖ សួរផ្លូវ និងជិះយានយន្ត (ពាក្យថ្មី គ្មានទម្រង់កិរិយា) រួចនិយាយពីដំណើរម្សិលមិញ (អតីតកាល)។ ច្បាប់សំខាន់៖ ជួរពីរ U4 ពង្រីកទៅអតីតកាល (សកម្មភាព → went/took/V-ed គ្មាន was) · did/didn't លេបអតីតកាលត្រឡប់វិញ · -ed /t/ /d/ /ɪd/ សូរតាមសំឡេងផ្គុំ។",
+  "tiles": [
+   {
+    "img": "img/x-jih.svg",
+    "ko": "take a tuk-tuk · by bus · ride a motorbike",
+    "en": "ជិះ = take / by Ø / ride — អាស្រ័យលើឡាន",
+    "color": "#EF7F1E"
+   },
+   {
+    "img": "img/x-ed3.svg",
+    "ko": "walked · stayed · waited",
+    "en": "-ed ៣ សំឡេង៖ tap /t/ · buzz /d/ · ២ clap /ɪd/ (ក្រោយ t/d តែប៉ុណ្ណោះ)",
+    "color": "#D64541"
+   },
+   {
+    "img": "img/x-didsteals.svg",
+    "ko": "did STEALS the past",
+    "en": "Did you go? — មិនមែន *Did you went?",
+    "color": "#0052A4"
+   },
+   {
+    "img": "img/x-chunks.svg",
+    "ko": "on the corner · at the traffic light",
+    "en": "near Ø the market · arrive at/in — ចំណុចឡុក",
+    "color": "#00A835"
+   }
+  ]
+ },
+ "cards": [
+  {
+   "sec": "street",
+   "img": "img/c1-map.svg",
+   "flat": true,
+   "alt": "A simple street map with a pin on the corner near a market icon",
+   "hook": "Where is…?",
+   "ko": "Excuse me — where is the hotel? — It's on Street 51, on the corner, near the Central Market.",
+   "en": "សុំទោស — សណ្ឋាគារនៅតែណា? — វានៅផ្លូវ ៥១ នៅកែងផ្លូវ ជិតផ្សារធំថ្មី។",
+   "audio": "audio/c1.mp3"
+  },
+  {
+   "sec": "street",
+   "img": "img/c2-directions.svg",
+   "flat": true,
+   "alt": "A straight arrow turning left at a traffic light icon",
+   "hook": "How do I get to…?",
+   "ko": "Excuse me, how do I get to the hospital? — Go straight, then turn left at the traffic light. It's on the right.",
+   "en": "សុំទោស តើខ្ញុំទៅមន្ទីរពេទ្យដូចម្ដេច? — ទៅត្រង់ រួចបត់ឆ្វេងនៅភ្លើងស្តុប។ វានៅខាងស្ដាំ។",
+   "audio": "audio/c2.mp3"
+  },
+  {
+   "sec": "ride",
+   "img": "img/c3-tuktuk.svg",
+   "flat": true,
+   "alt": "A tuk-tuk beside a phone showing a QR payment",
+   "hook": "Take me to…",
+   "ko": "Can you take me to BKK1, please? — Ten thousand riel by QR! It takes thirty minutes by tuk-tuk.",
+   "en": "សក់ អ្នកយកខ្ញុំទៅ BKK1 បានទេ? — ដប់ពាន់រៀល បង់ QR! វាចំណាយពេលសាមសិបនាទីតាមរថយន្តតុកតុក។",
+   "audio": "audio/c3.mp3"
+  },
+  {
+   "sec": "ride",
+   "img": "img/c4-busticket.svg",
+   "flat": true,
+   "alt": "A bus beside a paper ticket with a dashed edge",
+   "hook": "Bus ticket",
+   "ko": "Can I have a bus ticket to Siem Reap, please? — Do you go by bus or by motorbike? — By bus! Sometimes I walk to the station.",
+   "en": "សុំសំបុត្រឡានក្រុងទៅសៀមរាបបានទេ? — អ្នកទៅដោយឡានក្រុង ឬដោយម៉ូតូ? — ដោយឡានក្រុង! ពេលខ្លះខ្ញុំដើរទៅស្ថានីយ៍។",
+   "audio": "audio/c4.mp3"
+  },
+  {
+   "sec": "checkin",
+   "img": "img/c5-checkin.svg",
+   "flat": true,
+   "alt": "A passport beside a flight ticket and a room key card",
+   "hook": "Check in",
+   "ko": "Good afternoon! Can I check in, please? Here is my passport and my flight ticket. — Thank you! Room three-zero-five!",
+   "en": "ជម្រាបសួរ! សុំចុះឈ្មោះបានទេ? នេះជាលិខិតឆ្លងដែន និងសំបុត្រយន្តហោះរបស់ខ្ញុំ។ — អរគុណ! បន្ទប់ ៣០៥!",
+   "audio": "audio/c5.mp3"
+  },
+  {
+   "sec": "trip",
+   "img": "img/c6-yesterday.svg",
+   "flat": true,
+   "alt": "A calendar page marked yesterday beside a bus icon",
+   "hook": "Yesterday!",
+   "ko": "Yesterday, I went to Siem Reap! I bought a bus ticket for ten dollars, and it took five hours.",
+   "en": "ម្សិលមិញ ខ្ញុំទៅសៀមរាប! ខ្ញុំទិញសំបុត្រឡានក្រុងដប់ដុល្លារ ហើយវាចំណាយពេលប្រាំម៉ោង។",
+   "audio": "audio/c6.mp3"
+  },
+  {
+   "sec": "trip",
+   "img": "img/c7-trip.svg",
+   "flat": true,
+   "alt": "A hotel building beside a market stall with a noon clock",
+   "hook": "Arrived & stayed",
+   "ko": "We arrived at noon, checked in at a hotel, and stayed two nights. Then we walked to the market and waited ten minutes for a tuk-tuk!",
+   "en": "យើងមកដល់ពេលថ្ងៃត្រង់ ចុះឈ្មោះនៅសណ្ឋាគារ ហើយស្នាក់ពីរយប់។ បន្ទាប់មក យើងដើរទៅផ្សារ ហើយចាំរថយន្តតុកតុកដប់នាទី!",
+   "audio": "audio/c7.mp3"
+  },
+  {
+   "sec": "trip",
+   "img": "img/c8-didq.svg",
+   "flat": true,
+   "alt": "A question bubble beside a bus and an airplane icon",
+   "hook": "Did you…?",
+   "ko": "Did you take a flight to Siem Reap yesterday? — No, I didn't! I went by bus, and my brother worked yesterday.",
+   "en": "តើអ្នកជិះយន្តហោះទៅសៀមរាបម្សិលមិញទេ? — ទេ! ខ្ញុំទៅដោយឡានក្រុង ហើយបងប្រុសខ្ញុំធ្វើការម្សិលមិញ។",
+   "audio": "audio/c8.mp3"
+  }
+ ],
+ "qa": [
+  {
+   "title": "Traps · Khmer habits",
+   "small": "អានមុនគេ",
+   "kind": "trap",
+   "note": "ប្រយោគ ៥ ដែលជនជាតិខ្មែរច្រើននិយាយខុសពេលសួរផ្លូវ ជិះយានយន្ត និងនិយាយពីអតីតកាល។",
+   "items": [
+    {
+     "q": "Is 'Yesterday I see him' correct?",
+     "qen": "«Yesterday I see him» ត្រូវទេ?",
+     "qaudio": "audio/qt1.mp3",
+     "a": "No — yesterday needs the past: Yesterday I saw him. Time marker + past verb.",
+     "aen": "មិនត្រូវទេ។ ម្សិលមិញ ត្រូវការអតីតកាល៖ Yesterday I saw him។",
+     "why": "កិរិយាខ្មែរមិនប្ដូរទេ ហើយ បាន ច្រើនតែលាក់ក្នុងសំដី (Bounchan & Moore) — អ្នកសិក្សាបន្សល់កិរិយាដើម។ អង់គ្លេសប្ដូរ៖ saw/took/went។",
+     "audio": "audio/at1.mp3"
+    },
+    {
+     "q": "'Did you went to Siem Reap?' — correct?",
+     "qen": "«Did you went…?» ត្រូវទេ?",
+     "qaudio": "audio/qt2.mp3",
+     "a": "No — did STEALS the past back: Did you go? Answer: Yes, I did. / No, I didn't.",
+     "aen": "មិនត្រូវទេ។ did លេបអតីតកាលត្រឡប់វិញ៖ Did you go? ឆ្លើយថា៖ Yes, I did។",
+     "why": "ដូច does-steals ពី U4 — ជំនួយកិរិយាមួយគ្រប់គ្រងអតីតកាល កិរិយាធំត្រឡប់ជាទម្រង់ដើមវិញ។",
+     "audio": "audio/at2.mp3"
+    },
+    {
+     "q": "ride a taxi or take a taxi?",
+     "qen": "ជ្រើសរើស៖ ride a taxi ឬ take a taxi?",
+     "qaudio": "audio/qt3.mp3",
+     "a": "Take a taxi. And by + NO article: by bus, by tuk-tuk. Ride only for motorbike.",
+     "aen": "Take a taxi។ ហើយ by + គ្មាន a/an៖ by bus, by tuk-tuk។ Ride សម្រាប់តែម៉ូតូ។",
+     "why": "ខ្មែរមាន ជិះ ពាក្យតែមួយសម្រាប់អ្វីៗគ្រប់យាន។ អង់គ្លេសបំបែកជា take a… / by Ø… / ride — *by a bus ✗។",
+     "audio": "audio/at3.mp3"
+    },
+    {
+     "q": "'I arrived to the hotel' — correct?",
+     "qen": "«I arrived to the hotel» ត្រូវទេ?",
+     "qaudio": "audio/qt4.mp3",
+     "a": "No — arrive at the hotel, arrive in Siem Reap. And near + NO to: near the market.",
+     "aen": "មិនត្រូវទេ។ arrive at សណ្ឋាគារ · arrive in សៀមរាប។ ហើយ near គ្មាន to៖ near the market។",
+     "why": "ខ្មែរ «មកដល់/ទៅដល់» + ទីកន្លែងឡើងវិញ គ្មានពាក្យភ្ជាប់។ អង់គ្លេសត្រូវការ at (អាគារ) / in (ទីក្រុង)។",
+     "audio": "audio/at4.mp3"
+    },
+    {
+     "q": "Is 'How to get to the market?' natural speech?",
+     "qen": "«How to get to the market?» ជាសំណួរធម្មតាទេ?",
+     "qaudio": "audio/qt5.mp3",
+     "a": "Not as a question — say: Excuse me, how do I get to the market? 'How to…' is for maps and searches.",
+     "aen": "មិនមែនជាសំណួរទេ — និយាយថា៖ Excuse me, how do I get to the market? «How to…» សម្រាប់ផែនទី និងការស្វែងរកប៉ុណ្ណោះ។",
+     "why": "ខ្មែរអាចប្រើពាក្យបំបែក តែអង់គ្លេសសួរត្រូវការ do-support ពេញលេញ (L0 Rule 4)។",
+     "audio": "audio/at5.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Practice · លំហាត់",
+   "small": "ជ្រើសរើសចម្លើយ",
+   "kind": "gram",
+   "note": "ស្ដាប់ រួចជ្រើសរើសចម្លើយត្រូវក្នុងចិត្ត។",
+   "items": [
+    {
+     "q": "ជ្រើសរើស៖ I was go yesterday ឬ I went yesterday?",
+     "qen": "ជ្រើសរើស៖ I was go yesterday ឬ I went yesterday?",
+     "qaudio": "audio/qg1.mp3",
+     "a": "I went yesterday. Action verbs take NO was!",
+     "aen": "I went yesterday។ កិរិយាសកម្មភាព គ្មាន was!",
+     "why": "ជួរពីរ U4 ពង្រីកទៅអតីតកាល៖ សកម្មភាព → went/took/V-ed · គ្មាន was/were នាំមុខកិរិយា។",
+     "audio": "audio/ag1.mp3"
+    },
+    {
+     "q": "'waited' — one clap or two?",
+     "qen": "«waited» — ត្រឹមមួយ ឬពីរ?",
+     "qaudio": "audio/qg2.mp3",
+     "a": "Two! WAIT-ed /ˈweɪtɪd/ — the extra beat only after t or d.",
+     "aen": "ពីរ! WAIT-ed /ˈweɪtɪd/ — ចង្វាក់បន្ថែម ក្រោយ t ឬ d តែប៉ុណ្ណោះ។",
+     "why": "washed/finished = មួយ (1 clap) · waited = ពីរ (/ɪd/) — កុំចម្លងច្បាប់ 2-clap របស់ U4 wash-es/finish-es។",
+     "audio": "audio/ag2.mp3"
+    },
+    {
+     "q": "'The hotel is __ the corner' — on or in?",
+     "qen": "ជ្រើសរើសពាក្យភ្ជាប់៖ on ឬ in?",
+     "qaudio": "audio/qg3.mp3",
+     "a": "On the corner. And at the traffic light.",
+     "aen": "On the corner។ ហើយ at the traffic light។",
+     "why": "ចំណុចឡុក៖ on the corner · at the traffic light · near Ø the market — ខ្មែរ «នៅ» គ្របដណ្ដប់ទាំងអស់។",
+     "audio": "audio/ag3.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Real questions · សំណួរពិត",
+   "small": "គេនឹងសួរអ្នកបែបនេះ",
+   "kind": "qa",
+   "note": "សំណួរពិតនៅផ្លូវ ព្រលានយន្តហោះ និងសណ្ឋាគារ។ មានលំហាត់ត្រឡប់វិញពី L0/U2/U3/U4។",
+   "items": [
+    {
+     "q": "How do you spell your last name?",
+     "qen": "នាមត្រកូលអ្នកប្រកបអក្សរដូចម្ដេច?",
+     "qaudio": "audio/aq1.mp3",
+     "a": "S-O-K. Sok!",
+     "aen": "S-O-K. Sok!",
+     "why": "ត្រឡប់វិញពិតពី L0 (ស្លាកនៅព្រលានយន្តហោះ)។",
+     "audio": "audio/ac1.mp3"
+    },
+    {
+     "q": "Did you like the food in Siem Reap?",
+     "qen": "អ្នកចូលចិត្តអាហារនៅសៀមរាបទេ?",
+     "qaudio": "audio/aq2.mp3",
+     "a": "Yes! I ate rice and fresh fish.",
+     "aen": "បាទ/ចាស! ខ្ញុំញ៉ាំបាយ និងត្រីស្រស់។",
+     "why": "J+14 U3 (eat/rice/fresh fish) + ate អតីតកាល (receptive)។",
+     "audio": "audio/ac2.mp3"
+    },
+    {
+     "q": "Did you pay by QR?",
+     "qen": "អ្នកបង់ដោយ QR ទេ?",
+     "qaudio": "audio/aq3.mp3",
+     "a": "Yes! Ten thousand riel.",
+     "aen": "បាទ/ចាស! ដប់ពាន់រៀល។",
+     "why": "J+21 U2 (KHQR + ម៉ឺន = ten thousand)។",
+     "audio": "audio/ac3.mp3"
+    },
+    {
+     "q": "Did your brother work yesterday?",
+     "qen": "បងប្រុសអ្នកធ្វើការម្សិលមិញទេ?",
+     "qaudio": "audio/aq4.mp3",
+     "a": "Yes, he did!",
+     "aen": "បាទ/ចាស!",
+     "why": "J+7 U4 (brother/work) + worked មួយ clap (/t/)។",
+     "audio": "audio/ac4.mp3"
+    },
+    {
+     "q": "Tell me about your weekend trip.",
+     "qen": "និយាយពីដំណើរចុងសប្ដាហ៍របស់អ្នក (D35 checkpoint)",
+     "qaudio": "audio/aq5.mp3",
+     "a": "Yesterday I went to Siem Reap with my brother. We took a bus and walked to the market…",
+     "aen": "ម្សិលមិញ ខ្ញុំទៅសៀមរាបជាមួយបងប្រុស។ យើងជិះឡានក្រុង ហើយដើរទៅផ្សារ…",
+     "why": "D35 voice-note ≥4 ប្រយោគ៖ yesterday + went/took/walked តម្រៀបជាស្គ្រីបដំណើរ។",
+     "audio": "audio/ac5.mp3"
+    }
+   ]
+  },
+  {
+   "title": "When stuck · ពេលនិយាយមិនចេះរីង",
+   "small": "ប្រយោគសង្គ្រោះ",
+   "kind": "surv",
+   "note": "និយាយប្រយោគទាំងនេះនៅពេលអ្នកត្រូវការជំនួយ។",
+   "items": [
+    {
+     "ko": "Can you show me on the map, please?",
+     "en": "អ្នកបង្ហាញលើផែនទីបានទេ?",
+     "audio": "audio/s1.mp3"
+    },
+    {
+     "ko": "Turn right here, please!",
+     "en": "បត់ស្ដាំនៅទីនេះ!",
+     "audio": "audio/s2.mp3"
+    },
+    {
+     "ko": "Did you say thirteen or thirty minutes?",
+     "en": "អ្នកពោលថា ១៣ ឬ ៣០ នាទី?",
+     "audio": "audio/s3.mp3"
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "title": "Transport · ការធ្វើដំណើរ",
+   "color": "#EF7F1E",
+   "items": [
+    {
+     "ko": "tuk-tuk",
+     "en": "n. តុកតុក / រ៉ឺម៉ក / កង់បី · take a tuk-tuk · by tuk-tuk (គ្មាន *a* ក្រោយ by)",
+     "audio": "audio/v01.mp3"
+    },
+    {
+     "ko": "bus",
+     "en": "n. ឡានក្រុង · by bus · took a bus to Siem Reap — coda /s/ hiss",
+     "audio": "audio/v02.mp3"
+    },
+    {
+     "ko": "taxi",
+     "en": "n. តាក់ស៊ី · take a taxi (មិនមែន *ride a taxi ទេ)",
+     "audio": "audio/v03.mp3"
+    },
+    {
+     "ko": "motorbike",
+     "en": "n. ម៉ូតូ · by motorbike · ride a motorbike (ride សម្រាប់តែរថយន្តសង់ពីរកង់)",
+     "audio": "audio/v04.mp3"
+    },
+    {
+     "ko": "take",
+     "en": "v. ជិះ (ឡាន/តុកតុក/យន្តហោះ) · ចំណាយពេល (past took) · take a tuk-tuk · It took thirty minutes",
+     "audio": "audio/v05.mp3"
+    },
+    {
+     "ko": "walk",
+     "en": "v. ដើរ (past walked /wɔːkt/ — 1 clap!) · walked to the market — silent l (L0 Trap 1)",
+     "audio": "audio/v06.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Street & Directions · ផ្លូវ និងទិស",
+   "color": "#0052A4",
+   "items": [
+    {
+     "ko": "street",
+     "en": "n. ផ្លូវ · on Street 51 — /str-/ onset + /t/ ស្រួច (ខ្មែរបាត់បង់ /r/ ក្នុង Cr-)",
+     "audio": "audio/v07.mp3"
+    },
+    {
+     "ko": "corner",
+     "en": "n. កែងផ្លូវ · on the corner — ទីតាំងយោងដ៏សំខាន់នៅភ្នំពេញ",
+     "audio": "audio/v08.mp3"
+    },
+    {
+     "ko": "traffic light",
+     "en": "n. ភ្លើងស្តុប / ភ្លើងចរាចរណ៍ · at the traffic light — កែងផ្លូវ #1 នៅភ្នំពេញ",
+     "audio": "audio/v09.mp3"
+    },
+    {
+     "ko": "turn",
+     "en": "v. បត់ (past turned) · turn left · turned right — turn ≠ town",
+     "audio": "audio/v10.mp3"
+    },
+    {
+     "ko": "left",
+     "en": "n./adv. ឆ្វេង (ខាងឆ្វេង) · turn left · on the left — /ft/ coda ត្រូវសូរ",
+     "audio": "audio/v11.mp3"
+    },
+    {
+     "ko": "right",
+     "en": "n./adv. ស្ដាំ (ខាងស្ដាំ) · turn right · on the right — silent gh",
+     "audio": "audio/v12.mp3"
+    },
+    {
+     "ko": "straight",
+     "en": "adv. ត្រង់ · go straight — /str-/ ទីពីរ + silent gh",
+     "audio": "audio/v13.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Places & Travel · កន្លែង និងដំណើរឆ្ងាយ",
+   "color": "#00A835",
+   "items": [
+    {
+     "ko": "airport",
+     "en": "n. ព្រលានយន្តហោះ (ផ្លូវការ៖ អាកាសយានដ្ឋាន) · at the airport · go to the airport",
+     "audio": "audio/v14.mp3"
+    },
+    {
+     "ko": "hotel",
+     "en": "n. សណ្ឋាគារ · at a hotel · near the hotel — ho-TEL (សំឡេងធ្ងន់ទីពីរ)",
+     "audio": "audio/v15.mp3"
+    },
+    {
+     "ko": "flight",
+     "en": "n. ជើងហោះហើរ · my flight to Siem Reap — /fl-/ + /t/ ស្រួច (flight ≠ fly)",
+     "audio": "audio/v16.mp3"
+    },
+    {
+     "ko": "ticket",
+     "en": "n. សំបុត្រ (យន្តហោះ/ឡានក្រុង) · bought a ticket — ប្រយ័ត្ន! សំបុត្រ = letter AND ticket",
+     "audio": "audio/v17.mp3"
+    },
+    {
+     "ko": "passport",
+     "en": "n. លិខិតឆ្លងដែន (សក់: ប៉ាស្ព័រ) · Here is my passport — PASS-port",
+     "audio": "audio/v18.mp3"
+    },
+    {
+     "ko": "room",
+     "en": "n. បន្ទប់ · Room three-zero-five — លេខបំបែកដូច U2 (zero/three)",
+     "audio": "audio/v19.mp3"
+    }
+   ]
+  },
+  {
+   "title": "Past Trip & Check-in · ដំណើរម្សិលមិញ",
+   "color": "#996CAC",
+   "items": [
+    {
+     "ko": "yesterday",
+     "en": "adv./n. ម្សិលមិញ (គ្មាន *on/at!) · Yesterday, I went to Siem Reap",
+     "audio": "audio/v20.mp3"
+    },
+    {
+     "ko": "check in",
+     "en": "phr.v. ចុះឈ្មោះចូល · Can I check in? · checked_in at two — /t/ លោតទៅពាក្យក្រោយ",
+     "audio": "audio/v21.mp3"
+    },
+    {
+     "ko": "arrive",
+     "en": "v. មកដល់ / ទៅដល់ (គ្មាន *to! ប្រើ at/in) · arrived_at the hotel — /d/ buzz + /v/",
+     "audio": "audio/v22.mp3"
+    },
+    {
+     "ko": "stay",
+     "en": "v. ស្នាក់នៅ · stayed_at a hotel — /steɪd/ សាមញ្ញបំផុត (zero cluster)",
+     "audio": "audio/v23.mp3"
+    },
+    {
+     "ko": "wait",
+     "en": "v. រង់ចាំ / ចាំ · waited ten minutes — WAIT-ed /ˈweɪtɪd/ ២ clap",
+     "audio": "audio/v24.mp3"
+    }
+   ]
+  }
+ ],
+ "full_title": "A trip out of town · ដំណើរក្រៅខេត្ត",
+ "published": "2026-12-23",
+ "full": [
+  {
+   "title": "Street & Directions · ផ្លូវ និងទិសដៅ",
+   "ko": "Excuse me — where is the hotel? — It's on Street 51, on the corner, near the Central Market. Excuse me, how do I get to the hospital? — Go straight, then turn left at the traffic light. It's on the right.",
+   "en": "សុំទោស — សណ្ឋាគារនៅតែណា? — វានៅផ្លូវ ៥១ នៅកែងផ្លូវ ជិតផ្សារធំថ្មី។ សុំទោស តើខ្ញុំទៅមន្ទីរពេទ្យដូចម្ដេច? — ទៅត្រង់ រួចបត់ឆ្វេងនៅភ្លើងស្តុប។ វានៅខាងស្ដាំ។"
+  },
+  {
+   "title": "Getting Around Town · ការធ្វើដំណើរក្នុងក្រុង",
+   "ko": "Can you take me to BKK1, please? — Ten thousand riel by QR! It takes thirty minutes by tuk-tuk. Can I have a bus ticket to Siem Reap, please? — Do you go by bus or by motorbike? — By bus! Sometimes I walk to the station.",
+   "en": "សក់ អ្នកយកខ្ញុំទៅ BKK1 បានទេ? — ដប់ពាន់រៀល បង់ QR! វាចំណាយពេលសាមសិបនាទីតាមរថយន្តតុកតុក។ សុំសំបុត្រឡានក្រុងទៅសៀមរាបបានទេ? — អ្នកទៅដោយឡានក្រុង ឬដោយម៉ូតូ? — ដោយឡានក្រុង! ពេលខ្លះខ្ញុំដើរទៅស្ថានីយ៍។"
+  },
+  {
+   "title": "Airport & Hotel · ព្រលានយន្តហោះ និងសណ្ឋាគារ",
+   "ko": "Good afternoon! Can I check in, please? Here is my passport and my flight ticket. — Thank you! Room three-zero-five!",
+   "en": "ជម្រាបសួរ! សុំចុះឈ្មោះបានទេ? នេះជាលិខិតឆ្លងដែន និងសំបុត្រយន្តហោះរបស់ខ្ញុំ។ — អរគុណ! បន្ទប់ ៣០៥!"
+  },
+  {
+   "title": "Yesterday's Trip · ដំណើរកម្សាន្តម្សិលមិញ",
+   "ko": "Yesterday, I went to Siem Reap! I bought a bus ticket for ten dollars, and it took five hours. We arrived at noon, checked in at a hotel, and stayed two nights. Then we walked to the market and waited ten minutes for a tuk-tuk! Did you take a flight to Siem Reap yesterday? — No, I didn't! I went by bus, and my brother worked yesterday.",
+   "en": "ម្សិលមិញ ខ្ញុំទៅសៀមរាប! ខ្ញុំទិញសំបុត្រឡានក្រុងដប់ដុល្លារ ហើយវាចំណាយពេលប្រាំម៉ោង។ យើងមកដល់ពេលថ្ងៃត្រង់ ចុះឈ្មោះនៅសណ្ឋាគារ ហើយស្នាក់ពីរយប់។ បន្ទាប់មក យើងដើរទៅផ្សារ ហើយចាំរថយន្តតុកតុកដប់នាទី! តើអ្នកជិះយន្តហោះទៅសៀមរាបម្សិលមិញទេ? — ទេ! ខ្ញុំទៅដោយឡានក្រុង ហើយបងប្រុសខ្ញុំធ្វើការម្សិលមិញ។"
+  }
+ ]
+}
